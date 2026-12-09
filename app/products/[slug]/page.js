@@ -2,8 +2,6 @@ import { notFound } from 'next/navigation';
 import ProductDetail from '@/components/ProductDetail';
 import ProductGrid from '@/components/ProductGrid';
 import Breadcrumb from '@/components/ui/Breadcrumb';
-import Rating from '@/components/ui/Rating';
-import Reveal from '@/components/ui/Reveal';
 import Button from '@/components/ui/Button';
 import {
   getAllProducts,
@@ -11,7 +9,6 @@ import {
   getProductBySlug,
   getRelatedProducts,
 } from '@/lib/products';
-import { getProductReviews, IS_SAMPLE_CONTENT } from '@/data/reviews';
 import { CURRENCY, SITE_URL } from '@/data/site';
 import { ArrowLeftIcon } from '@/components/ui/Icons';
 
@@ -61,7 +58,6 @@ export default async function ProductPage({ params }) {
   if (!product) notFound();
 
   const related = getRelatedProducts(product, 4);
-  const reviews = getProductReviews(product.slug);
   const categoryName = getCategoryName(product.category);
 
   const productJsonLd = {
@@ -73,14 +69,6 @@ export default async function ProductPage({ params }) {
     category: categoryName,
     image: product.images.map((image) => `${SITE_URL}${image.src}`),
     brand: { '@type': 'Brand', name: 'Core Byte Media LLC' },
-    // Google rejects an AggregateRating with no reviews behind it.
-    ...(product.reviews > 0 && {
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: product.rating,
-        reviewCount: product.reviews,
-      },
-    }),
     offers: {
       '@type': 'Offer',
       url: `${SITE_URL}/products/${product.slug}`,
@@ -117,43 +105,6 @@ export default async function ProductPage({ params }) {
       <div className="mt-6 lg:mt-8">
         <ProductDetail product={product} />
       </div>
-
-      {reviews.length > 0 && (
-        <section className="mt-20" aria-labelledby="product-reviews-heading">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <span className="eyebrow">Customer feedback</span>
-              <h2 id="product-reviews-heading" className="mt-3 text-2xl text-cream sm:text-3xl">
-                What buyers said
-              </h2>
-            </div>
-            <Rating value={product.rating} count={product.reviews} size={17} />
-          </div>
-
-          {IS_SAMPLE_CONTENT && (
-            <p className="mt-4 text-xs text-faint">
-              Sample content — demonstration reviews, not real customer feedback.
-            </p>
-          )}
-
-          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {reviews.map((review, index) => (
-              <Reveal key={`${review.name}-${index}`} delay={index * 70}>
-                <figure className="h-full rounded-xl border border-line bg-graphite p-5">
-                  <Rating value={review.rating} showValue={false} size={14} className="mb-3" />
-                  <blockquote className="text-sm leading-relaxed text-muted">
-                    {review.body}
-                  </blockquote>
-                  <figcaption className="mt-4 flex items-center justify-between border-t border-line pt-3 text-xs">
-                    <span className="text-cream">{review.name}</span>
-                    <span className="text-faint">{review.date}</span>
-                  </figcaption>
-                </figure>
-              </Reveal>
-            ))}
-          </div>
-        </section>
-      )}
 
       {related.length > 0 && (
         <section className="mt-20" aria-labelledby="related-heading">

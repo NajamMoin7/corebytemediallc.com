@@ -2,7 +2,8 @@ import Link from 'next/link';
 import { BRAND, CONTACT, FOOTER_LINKS, SOCIAL } from '@/data/site';
 import Logo from './Logo';
 import NewsletterForm from './NewsletterForm';
-import { SOCIAL_ICONS, MailIcon, PhoneIcon } from './ui/Icons';
+import CardBrandLogos from './CardBrandLogos';
+import { SOCIAL_ICONS, MailIcon, MapPinIcon, PhoneIcon } from './ui/Icons';
 
 const COLUMNS = [
   { title: 'Company', links: FOOTER_LINKS.company },
@@ -30,6 +31,17 @@ export default function Footer() {
             </p>
 
             <ul className="space-y-2.5 text-sm">
+              <li>
+                <address className="inline-flex items-start gap-2.5 not-italic text-muted">
+                  <MapPinIcon size={16} className="mt-0.5 shrink-0 text-gold/70" />
+                  <span>
+                    {BRAND.legalName}
+                    <br />
+                    {CONTACT.location.street}, {CONTACT.location.city}, {CONTACT.location.state}{' '}
+                    {CONTACT.location.postalCode}, {CONTACT.location.country}
+                  </span>
+                </address>
+              </li>
               <li>
                 <a
                   href={`mailto:${CONTACT.email}`}
@@ -76,6 +88,11 @@ export default function Footer() {
             </p>
             <NewsletterForm compact />
           </div>
+        </div>
+
+        <div className="mt-12 flex flex-col items-center gap-3 sm:flex-row sm:justify-between">
+          <p className="text-xs uppercase tracking-[0.16em] text-faint">Secure payments — we accept</p>
+          <CardBrandLogos />
         </div>
 
         <div className="rule-gold my-10 opacity-40" aria-hidden="true" />

@@ -28,7 +28,7 @@ const FEATURES = [
   {
     Icon: ShieldIcon,
     title: 'Secure Ordering',
-    body: 'Pay by card through secure fields hosted by our payment processor, or pay on delivery. Card details are never stored on this site.',
+    body: 'Pay by Visa, Mastercard, American Express or Discover through secure fields hosted by our payment processor. Card details are never stored on this site.',
   },
   {
     Icon: RefreshIcon,

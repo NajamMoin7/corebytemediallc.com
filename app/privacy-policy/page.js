@@ -247,9 +247,7 @@ const SECTIONS = [
           To process a card payment we share your name, billing and shipping address, email address,
           phone number, order total and order number with NMI, which handles that information under
           its own security standards and privacy policy. We keep the transaction reference NMI
-          returns so we can match payments to orders and handle refunds. Orders placed with Cash on
-          Delivery are paid in person between you and the carrier, so no payment details reach this
-          site at all.
+          returns so we can match payments to orders and handle refunds.
         </p>
       </>
     ),

@@ -1,4 +1,4 @@
-import { CONTACT, PAYMENT, SHIPPING, TAX } from '@/data/site';
+import { CONTACT, SHIPPING, TAX } from '@/data/site';
 import { formatPrice } from '@/lib/utils';
 import PolicyPage, { PolicyList, PolicyNote } from '@/components/PolicyPage';
 import { pageMetadata } from '@/lib/seo';
@@ -104,9 +104,6 @@ const SECTIONS = [
               — calculated on the order subtotal, before shipping.
             </>,
             'The exact shipping amount is shown in your cart and again at checkout before you confirm.',
-            PAYMENT.codSurcharge > 0
-              ? `A Cash on Delivery handling charge of ${formatPrice(PAYMENT.codSurcharge)} applies.`
-              : 'There is no additional handling charge for paying on delivery.',
           ]}
         />
         {SHIPPING.isDemoPricing && (
@@ -161,37 +158,6 @@ const SECTIONS = [
           ]}
         />
       </>
-    ),
-  },
-  {
-    id: 'payment-on-delivery',
-    title: 'Paying on delivery',
-    body: PAYMENT.codEnabled ? (
-      <>
-        <p>
-          As an alternative to paying by card at checkout, Cash on Delivery lets you pay the carrier
-          when your order is handed to you — nothing is charged beforehand.
-        </p>
-        <PolicyList
-          items={[
-            <>
-              Available on orders up to {formatPrice(PAYMENT.codOrderLimit)}. For larger orders,
-              contact us and we will arrange an alternative.
-            </>,
-            'Please have the exact order total ready — carriers do not always carry change.',
-            'Cash on Delivery depends on the carrier serving your address supporting it. If it is unavailable for your address, we will contact you before dispatch.',
-          ]}
-        />
-        <PolicyNote tone="plain">
-          We do not claim Cash on Delivery is available at every US address — availability is set by
-          the carrier, not by us.
-        </PolicyNote>
-      </>
-    ) : (
-      <p>
-        Cash on Delivery is not currently offered. See the checkout page for the payment methods
-        available now.
-      </p>
     ),
   },
   {

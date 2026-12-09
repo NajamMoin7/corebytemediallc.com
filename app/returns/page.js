@@ -174,7 +174,7 @@ const SECTIONS = [
             'We inspect the item against the eligibility conditions — this usually takes ' + RETURNS.inspectionDays + ' business days.',
             'We email you the outcome, whether approved or not, with the reason.',
             `Approved refunds are issued within ${RETURNS.refundDays}.`,
-            'Refunds are issued to the original payment method where one was used. For orders paid on delivery, we will contact you after approval to arrange the refund.',
+            'Refunds are issued to the original card used to pay for the order.',
           ].map((step, index) => (
             <li key={index} className="flex gap-3">
               <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-gold/35 text-[0.68rem] text-gold">

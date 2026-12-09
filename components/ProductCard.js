@@ -7,7 +7,6 @@ import { useCart } from '@/context/CartContext';
 import { getCategoryName } from '@/lib/products';
 import { cn, discountPercent, formatPrice } from '@/lib/utils';
 import Badge from './ui/Badge';
-import Rating from './ui/Rating';
 import QuickViewModal from './QuickViewModal';
 import { CartIcon, EyeIcon } from './ui/Icons';
 
@@ -116,8 +115,6 @@ export default function ProductCard({ product, priority = false, className = '' 
               {product.name}
             </Link>
           </h3>
-
-          <Rating value={product.rating} count={product.reviews} />
 
           <div className="mt-auto flex items-baseline gap-2 pt-2">
             <span className="text-lg font-semibold text-gold">{formatPrice(price)}</span>

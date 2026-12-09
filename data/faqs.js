@@ -1,4 +1,4 @@
-import { SHIPPING, RETURNS, CONTACT, PAYMENT, TAX } from './site';
+import { SHIPPING, RETURNS, CONTACT, TAX } from './site';
 import { formatPrice } from '@/lib/utils';
 
 export const FAQ_GROUPS = [
@@ -8,7 +8,7 @@ export const FAQ_GROUPS = [
     items: [
       {
         q: 'How do I place an order?',
-        a: 'Choose a product, select your size and colour, and add it to your cart. When you are ready, open the cart and continue to checkout. Fill in your delivery details, pay by card or choose Cash on Delivery, and confirm. You will see an order number on the confirmation screen — keep it for reference.',
+        a: 'Choose a product, select your size and colour, and add it to your cart. When you are ready, open the cart and continue to checkout. Fill in your delivery details, enter your card details, and confirm. You will see an order number on the confirmation screen — keep it for reference.',
       },
       {
         q: 'Do I need an account to order?',
@@ -56,7 +56,7 @@ export const FAQ_GROUPS = [
       },
       {
         q: 'How much is shipping?',
-        a: `Standard shipping is a flat ${formatPrice(SHIPPING.standardRate)} per order, and free on orders over ${formatPrice(SHIPPING.freeShippingThreshold)}. These are example rates held in one configuration file and can be adjusted at any time.`,
+        a: `Standard shipping is a flat ${formatPrice(SHIPPING.standardRate)} per order, and free on orders over ${formatPrice(SHIPPING.freeShippingThreshold)}.`,
       },
       {
         q: 'Do you ship across the United States?',
@@ -82,30 +82,11 @@ export const FAQ_GROUPS = [
     items: [
       {
         q: 'What payment methods can I use?',
-        a: PAYMENT.cardEnabled
-          ? 'You can pay by credit or debit card at checkout.'
-          : `Online card payment is being prepared and is not connected yet.${
-              PAYMENT.codEnabled
-                ? ' In the meantime you can order with Cash on Delivery, where you pay the carrier when your parcel arrives.'
-                : ' Please contact us to arrange an order in the meantime.'
-            }`,
+        a: 'We accept Visa, Mastercard, American Express and Discover credit and debit cards at checkout. Card is the only payment method we accept.',
       },
       {
-        q: 'Can I pay by credit or debit card?',
-        a: PAYMENT.cardEnabled
-          ? 'Yes — card payment is available at checkout.'
-          : 'Not yet. Card payment appears at checkout because the store is being prepared for it, but it is disabled. No card number, expiry date or security code is requested or stored anywhere on this website, and no payment is ever simulated.',
-      },
-      {
-        q: 'Is there an extra charge for Cash on Delivery?',
-        a:
-          PAYMENT.codSurcharge > 0
-            ? `Yes — a Cash on Delivery handling charge of ${formatPrice(PAYMENT.codSurcharge)} applies.`
-            : 'No. There is no additional handling charge for paying on delivery.',
-      },
-      {
-        q: 'Is there a limit on Cash on Delivery orders?',
-        a: `Cash on Delivery is available on orders up to ${formatPrice(PAYMENT.codOrderLimit)}. For larger orders, contact us and we will arrange an alternative.`,
+        q: 'Is my card information secure?',
+        a: 'Yes. Card details are entered into secure fields hosted by our payment processor, NMI. They are never sent to or stored on this website.',
       },
       {
         q: 'Do you charge sales tax?',

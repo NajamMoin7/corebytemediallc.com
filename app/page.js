@@ -4,7 +4,6 @@ import FeaturedProducts from '@/components/home/FeaturedProducts';
 import WhyChooseUs from '@/components/home/WhyChooseUs';
 import CustomPrinting from '@/components/home/CustomPrinting';
 import HowItWorks from '@/components/home/HowItWorks';
-import Testimonials from '@/components/home/Testimonials';
 import NewsletterSection from '@/components/home/NewsletterSection';
 import { BRAND } from '@/data/site';
 import { pageMetadata } from '@/lib/seo';
@@ -26,7 +25,6 @@ export default function HomePage() {
       <WhyChooseUs />
       <CustomPrinting />
       <HowItWorks />
-      <Testimonials />
       <NewsletterSection />
     </>
   );

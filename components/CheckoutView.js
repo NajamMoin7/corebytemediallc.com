@@ -4,18 +4,9 @@ import Image from 'next/image';
 import { useRef, useState } from 'react';
 import { useCart } from '@/context/CartContext';
 import { useToast } from '@/context/ToastContext';
-import { cartTotals, saveOrder } from '@/lib/cart';
-import {
-  formatDate,
-  formatPhone,
-  formatPrice,
-  generateOrderNumber,
-  isValidEmail,
-  isValidPhone,
-  isValidZipCode,
-} from '@/lib/utils';
+import { saveOrder } from '@/lib/cart';
+import { formatPrice, isValidEmail, isValidPhone, isValidZipCode } from '@/lib/utils';
 import { PAYMENT, TAX } from '@/data/site';
-import { US_STATES } from '@/data/us-states';
 import CheckoutForm from './CheckoutForm';
 import PaymentMethod from './PaymentMethod';
 import CardFields from './CardFields';
@@ -37,13 +28,21 @@ const EMPTY_FORM = {
   zipCode: '',
   country: 'United States',
   notes: '',
+  billingSameAsShipping: true,
+  billingName: '',
+  billingLine1: '',
+  billingLine2: '',
+  billingCity: '',
+  billingState: '',
+  billingZip: '',
 };
 
-/** The method a shopper lands on: card when it is live, otherwise COD. */
-const DEFAULT_PAYMENT_METHOD = PAYMENT.cardEnabled ? 'card' : PAYMENT.codEnabled ? 'cod' : null;
+/** Card is the only payment method. */
+const DEFAULT_PAYMENT_METHOD = PAYMENT.cardEnabled ? 'card' : null;
 
 /**
- * Checkout flow: validate → choose payment → place order → confirmation.
+ * Checkout flow: contact → shipping address → billing address → card payment
+ * → place order → confirmation.
  *
  * Only a payment method that is enabled in STORE_CONFIG can place an order.
  * Card is blocked before any submission happens while `cardEnabled` is false.
@@ -63,10 +62,8 @@ export default function CheckoutView() {
   const [paymentError, setPaymentError] = useState(null);
   const cardFields = useRef(null);
 
-  /** Closing the card notice falls back to a method that can actually complete. */
   function dismissCardNotice() {
     setCardModalOpen(false);
-    if (PAYMENT.codEnabled) setPayment('cod');
   }
 
   function handleChange(field, value) {
@@ -105,6 +102,19 @@ export default function CheckoutView() {
       next.zipCode = 'Enter a valid ZIP code, e.g. 78758 or 78758-1234.';
 
     if (!values.country) next.country = 'Please select a country.';
+
+    if (!values.billingSameAsShipping) {
+      if (values.billingName.trim().length < 3)
+        next.billingName = 'Please enter the name as it appears on the card.';
+      if (!values.billingLine1.trim()) next.billingLine1 = 'Please enter your billing street address.';
+      else if (values.billingLine1.trim().length < 5)
+        next.billingLine1 = 'Please enter a complete street address.';
+      if (!values.billingCity.trim()) next.billingCity = 'Please enter your billing city.';
+      if (!values.billingState) next.billingState = 'Please select a billing state.';
+      if (!values.billingZip.trim()) next.billingZip = 'Please enter your billing ZIP code.';
+      else if (!isValidZipCode(values.billingZip))
+        next.billingZip = 'Enter a valid ZIP code, e.g. 78758 or 78758-1234.';
+    }
 
     setErrors(next);
     return next;
@@ -174,8 +184,7 @@ export default function CheckoutView() {
     if (placing) return;
 
     // Never let a disabled method reach order placement.
-    const methodEnabled =
-      (payment === 'card' && PAYMENT.cardEnabled) || (payment === 'cod' && PAYMENT.codEnabled);
+    const methodEnabled = payment === 'card' && PAYMENT.cardEnabled;
     if (!methodEnabled) {
       setCardModalOpen(true);
       return;
@@ -195,42 +204,7 @@ export default function CheckoutView() {
       return;
     }
 
-    if (payment === 'card') {
-      placeCardOrder();
-      return;
-    }
-
-    setPlacing(true);
-
-    // Brief pause so the button state is perceptible; a real deployment awaits
-    // the order API here instead.
-    window.setTimeout(() => {
-      const stateName =
-        US_STATES.find((state) => state.code === values.state)?.name ?? values.state;
-
-      const placed = {
-        orderNumber: generateOrderNumber(),
-        placedAt: formatDate(new Date()),
-        customer: {
-          ...values,
-          phone: formatPhone(values.phone),
-          stateName,
-        },
-        items,
-        totals: cartTotals(items, { paymentMethod: 'cod' }),
-        paymentMethod: 'cod',
-        hasCustomItems: items.some((item) => Boolean(item.custom)),
-      };
-
-      completeOrder(placed);
-
-      toast({
-        title: 'Order placed successfully.',
-        description: `Order ${placed.orderNumber} — pay ${formatPrice(placed.totals.total)} on delivery.`,
-        variant: 'success',
-        duration: 7000,
-      });
-    }, 700);
+    placeCardOrder();
   }
 
   if (order) {
@@ -282,7 +256,7 @@ export default function CheckoutView() {
             <fieldset className="space-y-5">
               <legend className="mb-5 flex items-center gap-3">
                 <span className="flex h-8 w-8 items-center justify-center rounded-full border border-gold/35 text-xs font-semibold text-gold">
-                  03
+                  04
                 </span>
                 <span className="text-lg text-cream">Payment Method</span>
               </legend>
@@ -332,7 +306,7 @@ export default function CheckoutView() {
             <section aria-labelledby="review-heading">
               <h2 id="review-heading" className="mb-5 flex items-center gap-3">
                 <span className="flex h-8 w-8 items-center justify-center rounded-full border border-gold/35 text-xs font-semibold text-gold">
-                  04
+                  05
                 </span>
                 <span className="text-lg text-cream">Review Your Order</span>
               </h2>
@@ -373,10 +347,8 @@ export default function CheckoutView() {
                   {placing ? (
                     <>
                       <Spinner size={16} className="text-ink" />
-                      {payment === 'card' ? 'Processing payment…' : 'Placing order…'}
+                      Processing payment…
                     </>
-                  ) : payment === 'cod' ? (
-                    'Place Order — Cash on Delivery'
                   ) : payment === 'card' ? (
                     `Pay ${formatPrice(totals.total)}`
                   ) : (
@@ -408,7 +380,7 @@ export default function CheckoutView() {
         title="Online Card Payment Coming Soon"
         footer={
           <Button fullWidth onClick={dismissCardNotice}>
-            {PAYMENT.codEnabled ? 'Continue with Cash on Delivery' : 'Back to checkout'}
+            Back to checkout
           </Button>
         }
       >
@@ -417,10 +389,8 @@ export default function CheckoutView() {
             <CreditCardIcon size={28} />
           </span>
           <p className="text-sm leading-relaxed text-muted">
-            Card payments are currently being prepared.{' '}
-            {PAYMENT.codEnabled
-              ? 'In the meantime you can complete this order with Cash on Delivery and pay the carrier when it arrives.'
-              : 'Please check back soon, or contact us for available ordering options.'}
+            Card payments are currently being prepared. Please check back soon, or contact us for
+            available ordering options.
           </p>
           <p className="text-xs leading-relaxed text-faint">
             No payment was attempted, and no card number, expiry date or security code was requested

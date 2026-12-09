@@ -2,7 +2,7 @@
 
 A static, front-end-only e-commerce site for **corebytemediallc.com**, built with Next.js 16
 (App Router), Tailwind CSS v4 and JavaScript. There is no backend: the catalogue is local data,
-the cart lives in `localStorage`, and orders are completed client-side with Cash on Delivery.
+the cart lives in `localStorage`, and card payments are processed through NMI (`/api/checkout`).
 
 ```bash
 npm install
@@ -56,7 +56,6 @@ size changes, the script stops and tells you to re-measure the crop boxes in
 | Social media URLs (currently `null` → rendered as inert, not fake links) | `SOCIAL` in `data/site.js` |
 | Region, currency, shipping, tax and payment | `STORE_CONFIG` in `data/site.js` — see below |
 | Return window and refund timings | `RETURNS` in `data/site.js` |
-| Customer testimonials (clearly labelled sample content in the UI) | `data/reviews.js` |
 | Product mockup art (generated SVGs, not photography) | `public/products/`, `public/mockups/` |
 
 ---
@@ -74,7 +73,7 @@ STORE_CONFIG = {
   currency: { code: 'USD', symbol: '$', locale: 'en-US', decimals: 2, filterStep: 5 },
   shipping: { standardRate: 5.95, freeShippingThreshold: 75, estimate: {…} },
   tax:      { enabled: false, rate: 0, label: 'Sales tax' },
-  payment:  { cardEnabled: false, codEnabled: true, codOrderLimit: 500, codSurcharge: 0 },
+  payment:  { cardEnabled: true, cardOrderLimit: 2000 },
 }
 ```
 
@@ -98,8 +97,7 @@ checkout and order confirmation — the arithmetic is already wired through `cal
 `cardEnabled` is **false** — no gateway is connected. Card is listed first at checkout because
 that is what a US shopper expects, but selecting it opens an "Online Card Payment Coming Soon"
 notice and can never place an order. There are no card number, expiry or CVV fields anywhere in
-this codebase and no payment is ever simulated. Cash on Delivery covers ordering in the meantime
-and is itself a flag (`codEnabled`) that can be switched off in one line once card is live.
+this codebase and no payment is ever simulated.
 
 ---
 
@@ -139,7 +137,7 @@ The code is deliberately seamed so a backend drops in without touching the UI:
 
 ## Payment
 
-**Cash on Delivery is the only working method.** The card option is rendered at checkout so the
+**Card (Visa, Mastercard, American Express, Discover) via NMI is the only payment method.** Cash on Delivery and sample testimonials were removed at the acquiring bank's request. The card option is rendered at checkout so the
 UI is ready for a gateway, but it is disabled: selecting it opens a "Card Payment is Currently
 Unavailable" dialog and cannot place an order. No card fields exist anywhere in this codebase —
 nothing is collected, transmitted, stored or simulated.

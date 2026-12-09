@@ -1,5 +1,6 @@
 import {
   CheckoutError,
+  billingAddress,
   chargeToken,
   isValidToken,
   orderTotals,
@@ -161,6 +162,8 @@ export async function POST(request) {
           zipCode: customer.zipCode.trim(),
           country: 'United States',
           notes: typeof customer.notes === 'string' ? customer.notes.trim() : '',
+          billingSameAsShipping: customer.billingSameAsShipping,
+          billing: billingAddress(customer),
         },
       },
     });

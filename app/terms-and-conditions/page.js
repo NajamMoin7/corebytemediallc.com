@@ -1,4 +1,4 @@
-import { BRAND, CONTACT, PAYMENT, RETURNS, SHIPPING, SITE_URL, TAX } from '@/data/site';
+import { BRAND, CONTACT, RETURNS, SHIPPING, SITE_URL, TAX } from '@/data/site';
 import { formatPrice } from '@/lib/utils';
 import PolicyPage, { PolicyList, PolicyNote } from '@/components/PolicyPage';
 import { pageMetadata } from '@/lib/seo';
@@ -6,7 +6,7 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata = pageMetadata({
   title: 'Terms & Conditions',
   description:
-    'Terms of use for the Core Byte Media LLC website — orders, pricing, cancellation, Cash on Delivery, customised products, intellectual property in uploaded designs, prohibited content and liability.',
+    'Terms of use for the Core Byte Media LLC website — orders, pricing, cancellation, card payments, customised products, intellectual property in uploaded designs, prohibited content and liability.',
   path: '/terms-and-conditions',
 });
 
@@ -120,7 +120,7 @@ const SECTIONS = [
             'Standard catalogue orders can be cancelled before dispatch — contact us as soon as possible with your order number.',
             'Customised orders can be cancelled only before printing starts. Once your artwork is on the press, the order cannot be cancelled.',
             'We may cancel an order if we cannot fulfil it, if the delivery address is unreachable, or if repeated delivery attempts fail.',
-            'Because payment is taken on delivery, a cancellation before dispatch means nothing has been charged.',
+            'If an order is cancelled before dispatch, the full amount charged to your card is refunded to the same card.',
           ]}
         />
       </>
@@ -137,23 +137,10 @@ const SECTIONS = [
           are entered into fields hosted by NMI and are never stored on this website. If a payment
           is declined, no order is placed.
         </PolicyNote>
-        {PAYMENT.codEnabled && (
-          <>
-            <p>
-              Orders can also be completed with Cash on Delivery. Payment is made to the carrier at
-              the point of delivery.
-            </p>
-            <PolicyList
-              items={[
-                'The amount payable is the order total shown at checkout, including shipping.',
-                'Please have the exact amount ready — carriers may not carry change.',
-                `Cash on Delivery is available on orders up to ${formatPrice(PAYMENT.codOrderLimit)}.`,
-                'Availability depends on the carrier serving your address supporting payment on delivery. Where it is not supported, we will contact you before dispatch.',
-                'Refusing delivery without a valid reason, or repeatedly failing to accept parcels, may result in us declining future Cash on Delivery orders.',
-              ]}
-            />
-          </>
-        )}
+        <p>
+          We accept Visa, Mastercard, American Express and Discover credit and debit cards. Card is
+          the only payment method available on this website.
+        </p>
       </>
     ),
   },

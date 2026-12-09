@@ -1,6 +1,7 @@
 import { PAYMENT, SHIPPING, TAX } from '@/data/site';
 import { formatPrice } from '@/lib/utils';
 import Button from './ui/Button';
+import CardBrandLogos from './CardBrandLogos';
 import { ShieldIcon, TruckIcon } from './ui/Icons';
 
 /**
@@ -67,13 +68,6 @@ export default function CartSummary({
             </dd>
           </div>
 
-          {totals.codFee > 0 && (
-            <div className="flex items-center justify-between">
-              <dt className="text-muted">Cash on Delivery fee</dt>
-              <dd className="text-cream tabular-nums">{formatPrice(totals.codFee)}</dd>
-            </div>
-          )}
-
           <div className="flex items-baseline justify-between border-t border-line pt-4">
             <dt className="text-base text-cream">Total</dt>
             <dd className="text-2xl font-semibold text-gold tabular-nums">
@@ -102,11 +96,13 @@ export default function CartSummary({
             <ShieldIcon size={15} className="mt-px shrink-0 text-gold/70" />
             <span>
               {PAYMENT.cardEnabled
-                ? 'Secure checkout.'
+                ? 'Secure card checkout. We accept Visa, Mastercard, American Express and Discover.'
                 : 'No card details are collected anywhere on this site.'}
             </span>
           </li>
         </ul>
+
+        {PAYMENT.cardEnabled && <CardBrandLogos size="sm" />}
 
         {SHIPPING.isDemoPricing && (
           <p className="text-[0.65rem] leading-relaxed text-faint">

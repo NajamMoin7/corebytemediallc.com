@@ -105,11 +105,11 @@ export const STORE_CONFIG = {
   },
 
   /**
-   * DEMO VALUES — example rates for the storefront. Change these numbers and
-   * every quote across cart, checkout, the shipping page and the FAQ updates.
+   * Shipping rates. Change these numbers and every quote across cart,
+   * checkout, the shipping page and the FAQ updates.
    */
   shipping: {
-    isDemoPricing: true,
+    isDemoPricing: false,
     /** Flat standard shipping charge, in the store currency. */
     standardRate: 5.95,
     /** Orders at or above this subtotal ship free. */
@@ -141,19 +141,14 @@ export const STORE_CONFIG = {
   },
 
   /**
-   * Payment availability. No gateway is connected, so card is off. Flip
-   * `cardEnabled` once a real provider is integrated — see the seam in
-   * components/CheckoutView.js.
+   * Payment availability. Card is the only payment method — Cash on Delivery
+   * was removed at the request of the acquiring bank.
    */
   payment: {
     /** Card payments via NMI Collect.js — needs the NMI_* keys in .env.local. */
     cardEnabled: true,
     /** Largest card order accepted online, in the store currency — a fraud backstop. */
     cardOrderLimit: 2000,
-    codEnabled: true,
-    /** Cash on Delivery ceiling, in the store currency. */
-    codOrderLimit: 500,
-    codSurcharge: 0,
   },
 };
 

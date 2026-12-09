@@ -8,7 +8,6 @@ import { getCategoryName } from '@/lib/products';
 import { discountPercent, formatPrice } from '@/lib/utils';
 import Modal from './ui/Modal';
 import Button from './ui/Button';
-import Rating from './ui/Rating';
 import Badge from './ui/Badge';
 import { ColorSelector, QuantitySelector, SizeSelector } from './ProductOptions';
 import { ArrowRightIcon, CartIcon } from './ui/Icons';
@@ -63,7 +62,6 @@ function QuickViewPanel({ product, onClose }) {
               {getCategoryName(product.category)}
             </span>
             <h2 className="text-2xl leading-tight text-cream">{product.name}</h2>
-            <Rating value={product.rating} count={product.reviews} />
           </div>
 
           <div className="flex items-baseline gap-3">

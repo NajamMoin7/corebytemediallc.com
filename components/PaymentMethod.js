@@ -1,8 +1,9 @@
 'use client';
 
 import { PAYMENT } from '@/data/site';
-import { cn, formatPrice } from '@/lib/utils';
-import { CashIcon, CheckIcon, CreditCardIcon } from './ui/Icons';
+import { cn } from '@/lib/utils';
+import { CheckIcon, CreditCardIcon } from './ui/Icons';
+import CardBrandLogos from './CardBrandLogos';
 
 /**
  * Payment method selection, driven by PAYMENT in STORE_CONFIG.
@@ -25,24 +26,11 @@ export default function PaymentMethod({ value, onChange, onCardAttempt }) {
         badgeTone={PAYMENT.cardEnabled ? 'available' : 'pending'}
         description={
           PAYMENT.cardEnabled
-            ? 'Pay securely by card. Your card details are handled by our payment provider and never stored on this site.'
+            ? 'Pay securely with Visa, Mastercard, American Express or Discover. Your card details are handled by our payment provider and never stored on this site.'
             : 'Online card payment is being prepared and is not connected yet. No card details are requested or stored anywhere on this website.'
         }
       />
-
-      {PAYMENT.codEnabled && (
-        <Option
-          selected={value === 'cod'}
-          onSelect={() => onChange('cod')}
-          Icon={CashIcon}
-          title="Cash on Delivery"
-          badge="Available"
-          badgeTone="available"
-          description={`Pay the carrier when your order arrives — nothing is charged before delivery. Available on orders up to ${formatPrice(
-            PAYMENT.codOrderLimit,
-          )}, subject to carrier support at your address.`}
-        />
-      )}
+      {PAYMENT.cardEnabled && <CardBrandLogos className="pl-1" />}
     </div>
   );
 }

@@ -11,7 +11,6 @@ import { discountPercent, formatPrice } from '@/lib/utils';
 import ProductGallery from './ProductGallery';
 import Badge from './ui/Badge';
 import Button from './ui/Button';
-import Rating from './ui/Rating';
 import Modal from './ui/Modal';
 import { ColorSelector, QuantitySelector, SizeSelector } from './ProductOptions';
 import {
@@ -108,8 +107,6 @@ export default function ProductDetail({ product }) {
             </h1>
 
             <div className="flex flex-wrap items-center gap-4">
-              <Rating value={product.rating} size={16} />
-              <span className="text-xs text-faint">{product.reviews} reviews</span>
               <span className="text-xs text-faint">SKU {product.sku}</span>
             </div>
           </div>

@@ -10,7 +10,7 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata = pageMetadata({
   title: 'Frequently Asked Questions',
   description:
-    'Answers about ordering, customisation and uploaded artwork, shipping times, Cash on Delivery, card payment availability, returns and sizing at Core Byte Media LLC.',
+    'Answers about ordering, customisation and uploaded artwork, shipping times, card payments, returns and sizing at Core Byte Media LLC.',
   path: '/faq',
   shareTitle: 'FAQ | Core Byte Media LLC',
 });

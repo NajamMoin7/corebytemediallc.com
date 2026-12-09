@@ -5,7 +5,7 @@ import { US_STATES, stateLabel } from '@/data/us-states';
 import { cn } from '@/lib/utils';
 
 /**
- * Customer and shipping fields, in US address order.
+ * Customer, shipping and billing fields, in US address order.
  *
  * Validation state is owned by the parent so the whole form can be checked in
  * one place on submit; this component only renders fields and errors.
@@ -147,6 +147,94 @@ export default function CheckoutForm({ values, errors, onChange }) {
           placeholder="Gate code, buzzer, safe place to leave the package, or anything else the carrier should know."
           hint="Optional."
         />
+      </Fieldset>
+
+      <Fieldset legend="Billing Address" step="03">
+        <label className="flex cursor-pointer items-start gap-3 rounded-lg border border-line bg-charcoal/40 p-4">
+          <input
+            id="billingSameAsShipping"
+            name="billingSameAsShipping"
+            type="checkbox"
+            checked={values.billingSameAsShipping}
+            onChange={(event) => onChange('billingSameAsShipping', event.target.checked)}
+            className="mt-0.5 h-4 w-4 shrink-0 accent-[#c9a227]"
+          />
+          <span className="text-sm leading-relaxed text-muted">
+            <span className="block text-cream">Billing address is the same as shipping address</span>
+            The billing address must match the address on file with your card issuer.
+          </span>
+        </label>
+
+        {!values.billingSameAsShipping && (
+          <>
+            <Field
+              id="billingName"
+              label="Name on Card"
+              value={values.billingName}
+              error={errors.billingName}
+              onChange={onChange}
+              autoComplete="billing name"
+              placeholder="Jordan Miller"
+              required
+            />
+            <Field
+              id="billingLine1"
+              label="Billing Address Line 1"
+              value={values.billingLine1}
+              error={errors.billingLine1}
+              onChange={onChange}
+              autoComplete="billing address-line1"
+              placeholder="Street address or PO box"
+              required
+            />
+            <Field
+              id="billingLine2"
+              label="Billing Address Line 2"
+              value={values.billingLine2}
+              error={errors.billingLine2}
+              onChange={onChange}
+              autoComplete="billing address-line2"
+              placeholder="Apartment, suite, unit, building, floor"
+              hint="Optional."
+            />
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              <Field
+                id="billingCity"
+                label="City"
+                value={values.billingCity}
+                error={errors.billingCity}
+                onChange={onChange}
+                autoComplete="billing address-level2"
+                placeholder="Austin"
+                required
+              />
+              <Field
+                id="billingState"
+                label="State"
+                value={values.billingState}
+                error={errors.billingState}
+                onChange={onChange}
+                autoComplete="billing address-level1"
+                as="select"
+                options={stateOptions}
+                placeholder="Select a state"
+                required
+              />
+              <Field
+                id="billingZip"
+                label="ZIP Code"
+                value={values.billingZip}
+                error={errors.billingZip}
+                onChange={onChange}
+                autoComplete="billing postal-code"
+                placeholder="78758"
+                inputMode="numeric"
+                maxLength={10}
+                required
+              />
+            </div>
+          </>
+        )}
       </Fieldset>
     </div>
   );
