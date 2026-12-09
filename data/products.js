@@ -81,7 +81,7 @@ export const PRODUCTS = [
     description:
       'A properly cut everyday tee in 180 GSM combed cotton, with a taped neck that holds its shape past the first few washes.',
     longDescription:
-      'The Classic Core Tee is the piece we build everything else around. The fabric is 180 GSM combed ring-spun cotton — light enough to wear through a Texas summer, dense enough that the print sits on the surface instead of sinking into the weave. Shoulder seams are taped, the collar is ribbed and pre-shrunk, and the side seams keep the body from twisting in the wash. Cut true to size with a straight body and a standard sleeve length.',
+      'The Classic Core Tee is the piece we build everything else around. The fabric is 180 GSM combed ring-spun cotton — light enough to wear through a hot summer, dense enough that the print sits on the surface instead of sinking into the weave. Shoulder seams are taped, the collar is ribbed and pre-shrunk, and the side seams keep the body from twisting in the wash. Cut true to size with a straight body and a standard sleeve length.',
     care: [
       'Machine wash cold, inside out',
       'Do not bleach',

@@ -52,8 +52,8 @@ export const CONTACT = {
   phoneDisplay: '(754) 247-8047',
   phoneHref: '+17542478047',
   hours: [
-    { days: 'Monday – Friday', time: '9:00 AM – 6:00 PM (CT)' },
-    { days: 'Saturday', time: '11:00 AM – 4:00 PM (CT)' },
+    { days: 'Monday – Friday', time: '9:00 AM – 6:00 PM (ET)' },
+    { days: 'Saturday', time: '11:00 AM – 4:00 PM (ET)' },
     { days: 'Sunday', time: 'Closed' },
   ],
   showStreetAddress: true,

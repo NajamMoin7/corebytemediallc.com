@@ -1,3 +1,4 @@
+import { RETURNS, SHIPPING } from '@/data/site';
 import SectionHeading from '../ui/SectionHeading';
 import Reveal from '../ui/Reveal';
 import {
@@ -23,7 +24,7 @@ const FEATURES = [
   {
     Icon: TruckIcon,
     title: 'Fast Shipping',
-    body: 'Made to order in two to four business days, then typically three to six days in transit anywhere in the contiguous United States.',
+    body: `Made to order in ${SHIPPING.estimate.processingDays}, then typically ${SHIPPING.estimate.standard} in transit anywhere in the contiguous United States.`,
   },
   {
     Icon: ShieldIcon,
@@ -33,7 +34,7 @@ const FEATURES = [
   {
     Icon: RefreshIcon,
     title: 'Easy Returns',
-    body: 'Seven days to return an unused catalogue item. Damaged or incorrect items are replaced regardless of category.',
+    body: `${RETURNS.windowDays} days to return an unused catalogue item. Damaged or incorrect items are replaced regardless of category.`,
   },
   {
     Icon: HeadsetIcon,
