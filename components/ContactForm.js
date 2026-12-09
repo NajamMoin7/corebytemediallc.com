@@ -21,10 +21,25 @@ const EMPTY = { name: '', email: '', phone: '', subject: '', message: '' };
 /**
  * Contact form.
  *
- * There is no mail backend on this site, so the message is validated and
- * acknowledged client-side rather than being sent anywhere. The success state
- * says so plainly and gives the direct email address as the working route.
+ * Submitting opens the visitor's email app with a message to the support
+ * address already filled in, so the enquiry reaches us by email. Nothing is
+ * sent to or stored on this website.
  */
+function buildMailto(values) {
+  const lines = [
+    values.message.trim(),
+    '',
+    '—',
+    `Name: ${values.name.trim()}`,
+    `Email: ${values.email.trim()}`,
+    values.phone.trim() ? `Phone: ${values.phone.trim()}` : null,
+  ].filter((line) => line !== null);
+
+  const subject = encodeURIComponent(`${values.subject} — ${values.name.trim()}`);
+  const body = encodeURIComponent(lines.join('\n'));
+  return `mailto:${CONTACT.email}?subject=${subject}&body=${body}`;
+}
+
 export default function ContactForm() {
   const { toast } = useToast();
   const [values, setValues] = useState(EMPTY);
@@ -69,8 +84,9 @@ export default function ContactForm() {
       return;
     }
 
+    window.location.href = buildMailto(values);
     setSubmitted(true);
-    toast({ title: 'Message ready to send.', variant: 'success' });
+    toast({ title: 'Your email app has opened with your message.', variant: 'success' });
   }
 
   if (submitted) {
@@ -82,17 +98,17 @@ export default function ContactForm() {
         <div className="space-y-2">
           <h2 className="text-xl text-cream">Thanks, {values.name.split(' ')[0]}</h2>
           <p className="mx-auto max-w-md text-sm leading-relaxed text-muted">
-            Your message has been validated and is ready to go.
+            Your email app should now be open with your message addressed to us. Press
+            send there to deliver it.
           </p>
         </div>
 
         <p className="mx-auto max-w-md rounded-lg border border-line bg-charcoal/50 p-4 text-xs leading-relaxed text-muted">
-          <span className="text-cream">One thing to know:</span> this storefront has no mail server
-          connected yet, so nothing was actually transmitted. To reach us right now, email{' '}
-          <a href={`mailto:${CONTACT.email}`} className="text-gold hover:text-champagne">
+          If your email app did not open, email us at{' '}
+          <a href={buildMailto(values)} className="text-gold hover:text-champagne">
             {CONTACT.email}
           </a>{' '}
-          directly — {CONTACT.responseTime.toLowerCase()}
+          or call {CONTACT.phoneDisplay}. {CONTACT.responseTime}
         </p>
 
         <Button

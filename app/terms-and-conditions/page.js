@@ -293,9 +293,8 @@ const SECTIONS = [
     body: (
       <>
         <p>
-          These terms may be updated as the business changes — particularly when payment, accounts or
-          order tracking are added. The revision date at the top of this page reflects the current
-          version.
+          These terms may be updated as the business changes. The revision date at the top of this
+          page reflects the current version.
         </p>
         <p>
           Orders are governed by the terms in force when the order was placed, not by a later
@@ -313,6 +312,10 @@ const SECTIONS = [
         <PolicyList
           items={[
             <>Business: {BRAND.legalName}</>,
+            <>
+              Address: {CONTACT.location.street}, {CONTACT.location.city}, {CONTACT.location.state}{' '}
+              {CONTACT.location.postalCode}, {CONTACT.location.country}
+            </>,
             <>
               Email:{' '}
               <a href={`mailto:${CONTACT.email}`} className="text-gold hover:text-champagne">

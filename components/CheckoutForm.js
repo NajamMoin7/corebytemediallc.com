@@ -41,7 +41,7 @@ export default function CheckoutForm({ values, errors, onChange }) {
             onChange={onChange}
             autoComplete="email"
             placeholder="you@example.com"
-            hint="Order confirmation and tracking are sent here."
+            hint="We use this to send order updates and tracking details."
             required
           />
           <Field

@@ -5,9 +5,11 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata = pageMetadata({
   title: 'Privacy Policy',
   description:
-    'What information Core Byte Media LLC collects, how it is used, how your browser stores cart and design data, and what rights you have over your information.',
+    'What information Core Byte Media LLC collects, how it is used and protected, who it is shared with, how card payments are handled, and what rights you have over your information.',
   path: '/privacy-policy',
 });
+
+const ADDRESS = `${CONTACT.location.street}, ${CONTACT.location.city}, ${CONTACT.location.state} ${CONTACT.location.postalCode}, ${CONTACT.location.country}`;
 
 const SECTIONS = [
   {
@@ -16,16 +18,15 @@ const SECTIONS = [
     body: (
       <>
         <p>
-          This policy covers {BRAND.legalName} and the website at{' '}
-          <span className="font-mono text-xs text-cream">{SITE_URL}</span>.
+          This policy explains how {BRAND.legalName} (&ldquo;we&rdquo;, &ldquo;us&rdquo;) collects,
+          uses and protects personal information when you visit{' '}
+          <span className="font-mono text-xs text-cream">{SITE_URL}</span>, place an order, or contact
+          us.
         </p>
-        <PolicyNote title="An honest description of how this website works">
-          This is a static storefront. It has no user accounts, no database, and no server-side
-          session storage. Cart contents, customisation drafts and order confirmations are kept in
-          your own browser using localStorage and sessionStorage. Information you enter at checkout
-          or in a form is processed in your browser — this website does not transmit it to a server
-          of ours, because there is not one connected yet. Order details reach us by the email
-          address given on this page.
+        <PolicyNote title="In short">
+          We collect only what we need to take payment for, produce and deliver your order and to
+          answer your questions. We do not sell or rent personal information, we do not run
+          advertising trackers, and card details are never stored on this website.
         </PolicyNote>
       </>
     ),
@@ -35,26 +36,35 @@ const SECTIONS = [
     title: 'Information collected',
     body: (
       <>
-        <p>The categories of information involved when you use this site:</p>
+        <p>The information involved when you use this website:</p>
         <PolicyList
           items={[
             <>
               <strong className="text-cream">Contact information</strong> — your name, email address
-              and phone number, when you enter them at checkout or in the contact form.
+              and phone number, entered at checkout.
+            </>,
+            <>
+              <strong className="text-cream">Shipping and billing address</strong> — the address we
+              deliver to and the billing address of your card, entered at checkout.
             </>,
             <>
               <strong className="text-cream">Order information</strong> — the products, sizes,
-              colours and quantities you select, your delivery address, and any order notes.
+              colours and quantities you order, the order total and number, and any delivery notes.
             </>,
             <>
-              <strong className="text-cream">Uploaded artwork</strong> — files you add in the
-              customiser. These are read by your browser and held in your browser; they are not
-              uploaded from that page.
+              <strong className="text-cream">Payment information</strong> — card details are entered
+              directly into fields hosted by our payment processor, NMI. We receive only a transaction
+              reference and the payment result, never your full card number or security code.
             </>,
             <>
-              <strong className="text-cream">Website usage</strong> — basic technical information
-              your browser sends to whichever service hosts this site, such as IP address and user
-              agent. We do not run analytics or advertising trackers on this website.
+              <strong className="text-cream">Artwork</strong> — design files you send us by email for
+              a customised order. Files placed in the on-site customiser stay in your browser and are
+              not uploaded.
+            </>,
+            <>
+              <strong className="text-cream">Technical information</strong> — your IP address and
+              browser details, which our hosting provider records in standard server logs and which
+              are used at checkout to help prevent fraud.
             </>,
           ]}
         />
@@ -62,55 +72,66 @@ const SECTIONS = [
     ),
   },
   {
-    id: 'contact-information',
-    title: 'Contact information',
+    id: 'how-used',
+    title: 'How information is used',
+    body: (
+      <PolicyList
+        items={[
+          'To process your card payment and prevent fraudulent transactions.',
+          'To produce, pack and deliver the items you ordered.',
+          'To contact you about your order, including sending tracking details and collecting artwork for a custom item.',
+          'To answer questions you send us by email or phone.',
+          'To handle cancellations, returns, exchanges and refunds.',
+          'To keep the business and tax records we are legally required to keep.',
+        ]}
+      />
+    ),
+  },
+  {
+    id: 'payment',
+    title: 'Payment information',
     body: (
       <>
+        <PolicyNote title="Card details are never stored on this site.">
+          Card payments are processed by our payment processor, NMI (Network Merchants, LLC). The
+          card number, expiry date and security code fields at checkout are hosted by NMI and sent
+          directly to them over an encrypted connection — this website never receives or stores
+          them. NMI returns a single-use token that we use to complete the charge.
+        </PolicyNote>
         <p>
-          Name, email and phone number are collected for one reason: to fulfil and deliver your
-          order, and to answer you if you write to us. Couriers require a reachable phone number,
-          which is why it is a required field at checkout.
-        </p>
-        <p>
-          We do not sell contact details, and we do not add you to a marketing list from a purchase
-          alone — the newsletter is a separate, explicit opt-in.
+          To process a card payment we share your name, billing and shipping address, email address,
+          phone number, IP address, order total and order number with NMI, which handles that
+          information under its own security standards and privacy policy. We keep the transaction
+          reference NMI returns so we can match payments to orders and issue refunds.
         </p>
       </>
     ),
   },
   {
-    id: 'order-information',
-    title: 'Order information',
+    id: 'sharing',
+    title: 'Who we share information with',
     body: (
       <>
-        <p>
-          Your order details are used to produce the correct items and get them to the right address.
-          The delivery address and phone number are shared with the carrier handling your parcel;
-          that is unavoidable if the parcel is to arrive.
-        </p>
+        <p>We share personal information only with the service providers needed to run the store:</p>
         <PolicyList
           items={[
-            'Order contents are used for production, packing and dispatch.',
-            'Delivery address and phone number are passed to the carrier.',
-            'Order records are kept for the period needed to handle returns, refunds and accounting obligations.',
+            <>
+              <strong className="text-cream">Payment processor (NMI)</strong> — to authorise and
+              process your card payment, as described above.
+            </>,
+            <>
+              <strong className="text-cream">Shipping carriers</strong> — the name, delivery address
+              and phone number needed to deliver your parcel.
+            </>,
+            <>
+              <strong className="text-cream">Hosting provider</strong> — serves this website and keeps
+              standard server logs.
+            </>,
           ]}
         />
-      </>
-    ),
-  },
-  {
-    id: 'website-usage',
-    title: 'Website usage',
-    body: (
-      <>
         <p>
-          This website does not include analytics scripts, advertising pixels or third-party
-          trackers. Any hosting provider serving these pages will keep standard server logs — that is
-          a property of web hosting generally, not something this site adds.
-        </p>
-        <p>
-          If analytics are added later, this policy will be updated before that happens rather than
-          after.
+          We may also disclose information where the law requires it. We do not sell, rent or trade
+          personal information, and we do not share it with advertisers.
         </p>
       </>
     ),
@@ -121,8 +142,8 @@ const SECTIONS = [
     body: (
       <>
         <p>
-          This website sets no tracking cookies. It does use your browser&apos;s own storage to
-          remember things between page loads:
+          This website sets no advertising or analytics cookies. It uses your browser&apos;s own
+          storage to remember things between page loads:
         </p>
         <div className="overflow-x-auto rounded-lg border border-line">
           <table className="w-full min-w-[30rem] border-collapse text-sm">
@@ -159,97 +180,54 @@ const SECTIONS = [
           </table>
         </div>
         <p>
-          All three live on your device only. Clearing your browser&apos;s site data removes them,
-          which will also empty your cart and any saved design.
+          These stay on your device. Clearing your browser&apos;s site data removes them, which also
+          empties your cart and any saved design. Our payment processor may set its own cookies on
+          the secure card fields to protect the payment.
         </p>
       </>
-    ),
-  },
-  {
-    id: 'how-used',
-    title: 'How information is used',
-    body: (
-      <PolicyList
-        items={[
-          'To produce, pack and deliver the items you ordered.',
-          'To contact you about an order, including collecting your artwork file for a custom item.',
-          'To answer questions you send through the contact form or by email.',
-          'To handle returns, exchanges and refunds.',
-          'To send newsletter emails, only where you subscribed explicitly.',
-        ]}
-      />
     ),
   },
   {
     id: 'protection',
-    title: 'Data protection',
+    title: 'How we protect your information',
     body: (
       <>
-        <PolicyNote title="What we can and cannot claim">
-          Because this site holds no customer database, there is no server-side customer data store
-          to secure — and we are not going to claim protections we have not built. What we can say is
-          that information reaching us by email is handled by the small number of people who need it
-          to fulfil your order, and is not shared beyond that.
-        </PolicyNote>
-        <p>
-          When a backend, order management system and payment gateway are connected, this section
-          will be rewritten to describe the actual technical measures in place at that point.
-        </p>
-        <p>
-          One practical note: no method of transmitting information over the internet is completely
-          secure. Please do not send card numbers, passwords or identity documents by email.
-        </p>
-      </>
-    ),
-  },
-  {
-    id: 'third-parties',
-    title: 'Third-party services',
-    body: (
-      <>
-        <p>Third parties currently involved in delivering this website and its orders:</p>
         <PolicyList
           items={[
-            <>
-              <strong className="text-cream">Hosting provider</strong> — serves these pages and keeps
-              standard server logs.
-            </>,
-            <>
-              <strong className="text-cream">Shipping carriers</strong> — receive the name, address
-              and phone number needed to deliver your parcel.
-            </>,
-            <>
-              <strong className="text-cream">Google Fonts</strong> — the site&apos;s typefaces are
-              downloaded and served from this site&apos;s own domain at build time, so your browser
-              does not contact Google when you visit.
-            </>,
+            'The whole website is served over HTTPS, so information you enter is encrypted in transit.',
+            'Card details go directly to NMI through secure hosted fields and are never stored on this website.',
+            'Order totals are recalculated on our server from our own price list before any card is charged.',
+            'Checkout attempts are rate-limited, and card security-code mismatches are automatically reversed, to guard against card fraud.',
+            'Access to order information is limited to the people who need it to fulfil and support your order.',
           ]}
         />
         <p>
-          Each of these handles your information under its own terms. We do not sell or rent personal
-          information to anyone.
+          No method of transmission over the internet is completely secure. Please never send card
+          numbers, passwords or identity documents to us by email.
         </p>
       </>
     ),
   },
   {
-    id: 'payment',
-    title: 'Payment information',
+    id: 'retention',
+    title: 'How long we keep information',
     body: (
-      <>
-        <PolicyNote title="Card details are never stored on this site.">
-          Card payments are processed by our payment processor, NMI (Network Merchants, LLC). The
-          card number, expiry date and security code fields at checkout are hosted by NMI and sent
-          directly to them — this storefront never receives or stores them. NMI returns a single-use
-          token that we use to complete the charge.
-        </PolicyNote>
-        <p>
-          To process a card payment we share your name, billing and shipping address, email address,
-          phone number, order total and order number with NMI, which handles that information under
-          its own security standards and privacy policy. We keep the transaction reference NMI
-          returns so we can match payments to orders and handle refunds.
-        </p>
-      </>
+      <p>
+        Order and payment records are kept for as long as needed to fulfil your order, handle
+        returns, refunds and chargebacks, and meet our accounting and tax obligations. Emails you
+        send us are kept for as long as needed to resolve your enquiry. Artwork files are used only
+        to produce your order.
+      </p>
+    ),
+  },
+  {
+    id: 'children',
+    title: 'Children',
+    body: (
+      <p>
+        This website is not directed at children under 13, and we do not knowingly collect personal
+        information from them. Orders must be placed by an adult able to enter into a contract.
+      </p>
     ),
   },
   {
@@ -262,16 +240,25 @@ const SECTIONS = [
           items={[
             'See what information we hold about you and your orders.',
             'Have inaccurate details corrected.',
-            'Have your information deleted, where we are not required to keep it for accounting or legal reasons.',
-            'Unsubscribe from newsletter emails at any time.',
+            'Have your information deleted, where we are not required to keep it for legal, tax or accounting reasons.',
             'Ask a question about how your information has been handled.',
           ]}
         />
         <p>
-          Information stored in your own browser is entirely under your control — clearing your site
-          data removes it immediately, without needing to ask us.
+          To make a request, contact us using the details below. We do not send marketing emails, so
+          there is nothing to unsubscribe from.
         </p>
       </>
+    ),
+  },
+  {
+    id: 'changes',
+    title: 'Changes to this policy',
+    body: (
+      <p>
+        We may update this policy as our services change. The date at the top of this page shows when
+        it was last revised.
+      </p>
     ),
   },
   {
@@ -282,6 +269,8 @@ const SECTIONS = [
         <p>Questions about this policy, or a request about your information:</p>
         <PolicyList
           items={[
+            <>Business: {BRAND.legalName}</>,
+            <>Address: {ADDRESS}</>,
             <>
               Email:{' '}
               <a href={`mailto:${CONTACT.email}`} className="text-gold hover:text-champagne">
@@ -289,7 +278,6 @@ const SECTIONS = [
               </a>
             </>,
             <>Phone: {CONTACT.phoneDisplay}</>,
-            <>Business: {BRAND.legalName}</>,
           ]}
         />
         <p>{CONTACT.responseTime}</p>
@@ -304,7 +292,7 @@ export default function PrivacyPolicyPage() {
       breadcrumb="Privacy Policy"
       eyebrow="Your information"
       title="Privacy Policy"
-      description="What information this website involves, where it is stored, who it is shared with, and what we are deliberately not claiming."
+      description="What information we collect, how it is used and protected, who it is shared with, and the choices you have."
       sections={SECTIONS}
     />
   );

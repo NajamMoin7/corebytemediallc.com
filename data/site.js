@@ -171,7 +171,7 @@ export const RETURNS = {
 export const COUNTRIES = ['United States'];
 
 /** Last review date shown on the policy pages. */
-export const POLICY_UPDATED = 'January 2026';
+export const POLICY_UPDATED = 'December 2026';
 
 export const NAV_LINKS = [
   { href: '/', label: 'Home' },

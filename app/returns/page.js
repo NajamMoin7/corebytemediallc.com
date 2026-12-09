@@ -205,7 +205,7 @@ const SECTIONS = [
             'Contact us with your order number and the size or colour you would like instead.',
             'We confirm availability before you send anything back.',
             'Once the original arrives and passes inspection, the replacement is dispatched.',
-            'If the replacement costs more, we invoice the difference; if it costs less, we refund it.',
+            'If the replacement costs more, we contact you to pay the difference by card; if it costs less, we refund the difference to your original card.',
           ]}
         />
         <p>

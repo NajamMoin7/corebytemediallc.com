@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import { BRAND, CONTACT, FOOTER_LINKS, SOCIAL } from '@/data/site';
 import Logo from './Logo';
-import NewsletterForm from './NewsletterForm';
 import CardBrandLogos from './CardBrandLogos';
 import { SOCIAL_ICONS, MailIcon, MapPinIcon, PhoneIcon } from './ui/Icons';
 
@@ -24,7 +23,7 @@ export default function Footer() {
 
       <div className="container-page relative py-14 lg:py-20">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
-          <div className="space-y-6 lg:col-span-4">
+          <div className="space-y-6 lg:col-span-6">
             <Logo height={104} />
             <p className="max-w-sm text-sm leading-relaxed text-muted">
               {BRAND.description}
@@ -80,14 +79,6 @@ export default function Footer() {
               </ul>
             </nav>
           ))}
-
-          <div className="lg:col-span-2">
-            <h2 className="eyebrow mb-5">Newsletter</h2>
-            <p className="mb-4 text-sm leading-relaxed text-muted">
-              New drops and restock notices. No more than a couple of emails a month.
-            </p>
-            <NewsletterForm compact />
-          </div>
         </div>
 
         <div className="mt-12 flex flex-col items-center gap-3 sm:flex-row sm:justify-between">
