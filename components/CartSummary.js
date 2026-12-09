@@ -56,7 +56,7 @@ export default function CartSummary({
             </dd>
           </div>
 
-          {/* Tax only appears when a real rate is configured — see STORE_CONFIG.tax. */}
+          {/* Tax only appears when a real rate is configured, see STORE_CONFIG.tax. */}
           <div className="flex items-center justify-between">
             <dt className="text-muted">{TAX.label}</dt>
             <dd className="tabular-nums">

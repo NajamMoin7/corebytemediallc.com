@@ -3,7 +3,7 @@
 import { cn } from '@/lib/utils';
 import { MinusIcon, PlusIcon } from './ui/Icons';
 
-/** Size selector — a radio group rendered as pills. */
+/** Size selector, a radio group rendered as pills. */
 export function SizeSelector({ sizes, value, onChange, error = false, idPrefix = 'size' }) {
   return (
     <div role="radiogroup" aria-label="Select a size" className="flex flex-wrap gap-2">

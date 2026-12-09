@@ -82,7 +82,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-center gap-3 sm:flex-row sm:justify-between">
-          <p className="text-xs uppercase tracking-[0.16em] text-faint">Secure payments — we accept</p>
+          <p className="text-xs uppercase tracking-[0.16em] text-faint">Secure payments: we accept</p>
           <CardBrandLogos />
         </div>
 
@@ -104,8 +104,8 @@ export default function Footer() {
                 return (
                   <li key={profile.key}>
                     <span
-                      title={`${profile.label} — link not configured yet`}
-                      aria-label={`${profile.label} — link not configured yet`}
+                      title={`${profile.label}: link not configured yet`}
+                      aria-label={`${profile.label}: link not configured yet`}
                       className="flex h-9 w-9 cursor-default items-center justify-center rounded-full border border-line text-faint/60"
                     >
                       <Icon size={16} />

@@ -8,7 +8,7 @@ import { useEffect, useState } from 'react';
  *
  * Why this rather than `loading.js`: every route here is statically prerendered
  * and prefetched, so a route-level Suspense fallback is never actually seen on
- * navigation — but it *does* force the server HTML for each page to be the
+ * navigation, but it *does* force the server HTML for each page to be the
  * fallback, with the real content streamed in afterwards. That costs LCP and
  * leaves crawlers without JS looking at a spinner. This gives the same feedback
  * on a slow connection while every page still ships complete HTML.
@@ -44,7 +44,7 @@ export default function NavigationProgress() {
 
       const destination = new URL(anchor.href, window.location.href);
       if (destination.origin !== window.location.origin) return;
-      // Same page, or only a hash change — no transition to report.
+      // Same page, or only a hash change, no transition to report.
       if (destination.pathname + destination.search === pathname + window.location.search) return;
 
       setActive(true);

@@ -84,7 +84,7 @@ function QuickViewPanel({ product, onClose }) {
 
               <div className="space-y-2.5">
                 <span className="text-xs uppercase tracking-[0.16em] text-faint">
-                  Colour <span className="text-muted normal-case tracking-normal">— {color}</span>
+                  Colour <span className="text-muted normal-case tracking-normal">: {color}</span>
                 </span>
                 <ColorSelector colors={product.colors} value={color} onChange={setColor} />
               </div>

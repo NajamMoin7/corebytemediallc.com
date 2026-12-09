@@ -53,7 +53,7 @@ export default function CheckoutForm({ values, errors, onChange }) {
             onChange={onChange}
             autoComplete="tel"
             placeholder="(512) 555-0123"
-            hint="US number — used only if there is a delivery problem."
+            hint="US number, used only if there is a delivery problem."
             required
           />
         </div>

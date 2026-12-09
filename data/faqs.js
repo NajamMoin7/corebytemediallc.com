@@ -8,7 +8,7 @@ export const FAQ_GROUPS = [
     items: [
       {
         q: 'How do I place an order?',
-        a: 'Choose a product, select your size and colour, and add it to your cart. When you are ready, open the cart and continue to checkout. Fill in your delivery details, enter your card details, and confirm. You will see an order number on the confirmation screen — keep it for reference.',
+        a: 'Choose a product, select your size and colour, and add it to your cart. When you are ready, open the cart and continue to checkout. Fill in your delivery details, enter your card details, and confirm. You will see an order number on the confirmation screen, keep it for reference.',
       },
       {
         q: 'Do I need an account to order?',
@@ -34,7 +34,7 @@ export const FAQ_GROUPS = [
       },
       {
         q: 'What happens to my uploaded design?',
-        a: 'On this website the preview runs entirely in your own browser — your file is read locally and never leaves your device. Nothing is uploaded to a server. Because of that, the actual artwork file has to be sent to us separately after ordering so we can print it; we will email you to collect it.',
+        a: 'On this website the preview runs entirely in your own browser, your file is read locally and never leaves your device. Nothing is uploaded to a server. Because of that, the actual artwork file has to be sent to us separately after ordering so we can print it; we will email you to collect it.',
       },
       {
         q: 'Do I need to own the design I upload?',
@@ -64,7 +64,7 @@ export const FAQ_GROUPS = [
       },
       {
         q: 'Do you ship internationally?',
-        a: 'Not through this website — checkout currently accepts US addresses only. If you are outside the United States, contact us before ordering and we will tell you whether we can help and what it would cost.',
+        a: 'Not through this website, checkout currently accepts US addresses only. If you are outside the United States, contact us before ordering and we will tell you whether we can help and what it would cost.',
       },
       {
         q: 'How do I track my order?',
@@ -124,7 +124,7 @@ export const FAQ_GROUPS = [
     items: [
       {
         q: 'How do I choose the right size?',
-        a: 'Every product page has a size guide with flat measurements. Measure a garment you already own and compare — it is more reliable than body measurements. If you are between sizes on a fitted style, size up.',
+        a: 'Every product page has a size guide with flat measurements. Measure a garment you already own and compare, it is more reliable than body measurements. If you are between sizes on a fitted style, size up.',
       },
       {
         q: 'Are the colours on screen accurate?',

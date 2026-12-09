@@ -25,7 +25,7 @@ export default function FeaturedCategories() {
         <SectionHeading
           eyebrow="Shop by category"
           title="Start with the right base"
-          description="Every product is printed to order. Pick the piece that suits the design — heavier fabrics for bold graphics, lighter ones for fine detail."
+          description="Every product is printed to order. Pick the piece that suits the design, heavier fabrics for bold graphics, lighter ones for fine detail."
           align="center"
         />
 

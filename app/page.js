@@ -8,11 +8,11 @@ import { BRAND } from '@/data/site';
 import { pageMetadata } from '@/lib/seo';
 
 export const metadata = pageMetadata({
-  title: `${BRAND.name} — Premium Print-on-Demand Apparel & Accessories`,
+  title: `${BRAND.name} | Premium Print-on-Demand Apparel & Accessories`,
   description:
     'Premium custom apparel and accessories printed to order in the USA. Shop t-shirts, hoodies, mugs, caps and totes, or upload your own design. Free US shipping over $75.',
   path: '/',
-  shareTitle: `${BRAND.name} — Designed for You. Made to Stand Out.`,
+  shareTitle: `${BRAND.name} | Designed for You. Made to Stand Out.`,
 });
 
 export default function HomePage() {

@@ -23,7 +23,7 @@ export default function ContactPage() {
       <PageHeader
         eyebrow="Get in touch"
         title="Contact Us"
-        description="Questions about an order, a custom design, sizing or a return — send them over and a person will answer."
+        description="Questions about an order, a custom design, sizing or a return, send them over and a person will answer."
         className="mt-6"
       />
 
@@ -40,7 +40,7 @@ export default function ContactPage() {
                 {CONTACT.email}
               </a>
               <p className="mt-1 text-xs leading-relaxed text-faint">
-                New orders, existing orders, returns and custom work — all handled from this
+                New orders, existing orders, returns and custom work, all handled from this
                 address.
               </p>
             </InfoCard>
@@ -83,7 +83,7 @@ export default function ContactPage() {
                 <p>{CONTACT.location.country}</p>
               </address>
               <p className="mt-3 text-xs leading-relaxed text-faint">
-                Business address. Every order is printed and shipped to order — there is no walk-in
+                Business address. Every order is printed and shipped to order, there is no walk-in
                 showroom, so please contact us before visiting.
               </p>
             </InfoCard>

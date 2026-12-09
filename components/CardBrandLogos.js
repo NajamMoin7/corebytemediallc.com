@@ -1,7 +1,7 @@
 import { cn } from '@/lib/utils';
 
 /**
- * Accepted card brand marks — Visa, Mastercard, American Express, Discover.
+ * Accepted card brand marks, Visa, Mastercard, American Express, Discover.
  *
  * Card-brand compliance requires the accepted brands to be displayed on the
  * website. Marks are inline SVG on a white tile, so they need no external

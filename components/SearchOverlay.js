@@ -132,7 +132,7 @@ function SearchPanel({ onClose }) {
               <SearchIcon size={40} className="text-line" />
               <p className="text-lg text-cream">No products match “{trimmed}”.</p>
               <p className="max-w-md text-sm text-muted">
-                Try a broader term such as a category name — hoodie, tee, mug — or browse the full
+                Try a broader term such as a category name (hoodie, tee, mug), or browse the full
                 catalogue.
               </p>
               <Link

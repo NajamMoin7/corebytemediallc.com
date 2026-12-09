@@ -39,7 +39,7 @@ const DEFAULTS = {
  *
  * Filter state lives in the URL so a filtered view can be linked and shared, and
  * so the header/footer category links land on the right filter. Everything is
- * computed from the local catalogue — no requests.
+ * computed from the local catalogue, no requests.
  */
 export default function ProductsBrowser() {
   const router = useRouter();
@@ -60,7 +60,7 @@ export default function ProductsBrowser() {
   const [maxPrice, setMaxPrice] = useState(fromUrl.maxPrice);
   const [filtersOpen, setFiltersOpen] = useState(false);
 
-  // Follow the URL when it changes from outside this component — a footer
+  // Follow the URL when it changes from outside this component, a footer
   // category link, the back button, a pasted link. Adjusted during render so
   // the grid never shows one state behind the address bar.
   const urlKey = searchParams.toString();

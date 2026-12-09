@@ -81,7 +81,7 @@ export const PRODUCTS = [
     description:
       'A properly cut everyday tee in 180 GSM combed cotton, with a taped neck that holds its shape past the first few washes.',
     longDescription:
-      'The Classic Core Tee is the piece we build everything else around. The fabric is 180 GSM combed ring-spun cotton — light enough to wear through a hot summer, dense enough that the print sits on the surface instead of sinking into the weave. Shoulder seams are taped, the collar is ribbed and pre-shrunk, and the side seams keep the body from twisting in the wash. Cut true to size with a straight body and a standard sleeve length.',
+      'The Classic Core Tee is the piece we build everything else around. The fabric is 180 GSM combed ring-spun cotton, light enough to wear through a hot summer, dense enough that the print sits on the surface instead of sinking into the weave. Shoulder seams are taped, the collar is ribbed and pre-shrunk, and the side seams keep the body from twisting in the wash. Cut true to size with a straight body and a standard sleeve length.',
     care: [
       'Machine wash cold, inside out',
       'Do not bleach',
@@ -105,9 +105,9 @@ export const PRODUCTS = [
     tags: ['oversized', 'streetwear', 'heavyweight', 'drop shoulder'],
     material: '240 GSM heavyweight cotton jersey',
     description:
-      'Dropped shoulders, a longer body and a 240 GSM hand-feel — built for large-format artwork that needs room.',
+      'Dropped shoulders, a longer body and a 240 GSM hand-feel, built for large-format artwork that needs room.',
     longDescription:
-      'A deliberately relaxed cut: dropped shoulder seams sit past the natural line, the body runs longer through the hem, and the 240 GSM jersey has enough weight to hang rather than cling. The wider chest panel is the reason people pick this one for custom work — a full-width graphic lands without wrapping around the side seam. Size down for a standard fit, stay true to size for the intended look.',
+      'A deliberately relaxed cut: dropped shoulder seams sit past the natural line, the body runs longer through the hem, and the 240 GSM jersey has enough weight to hang rather than cling. The wider chest panel is the reason people pick this one for custom work, a full-width graphic lands without wrapping around the side seam. Size down for a standard fit, stay true to size for the intended look.',
     care: [
       'Machine wash cold, inside out',
       'Wash with similar colours',
@@ -157,7 +157,7 @@ export const PRODUCTS = [
     tags: ['hoodie', 'essential', 'everyday', 'fleece'],
     material: '300 GSM cotton-blend fleece',
     description:
-      'A pared-back everyday hoodie — same construction as the Signature, lighter fleece, tonal print.',
+      'A pared-back everyday hoodie, same construction as the Signature, lighter fleece, tonal print.',
     longDescription:
       'Built on the same pattern as the Signature but in a lighter 300 GSM fleece, which makes it the more practical choice for most of the year. The print is tonal rather than gold, so it reads as a plain hoodie from a distance. Kangaroo pocket, ribbed cuffs and hem, flat drawcords. This is the one we recommend for bulk staff orders where you want something people will actually wear off-shift.',
     care: ['Machine wash cold', 'Tumble dry low', 'Do not bleach', 'Iron on reverse'],
@@ -180,7 +180,7 @@ export const PRODUCTS = [
     description:
       'A glazed ceramic mug with a wrap-around print area and a handle sized for a full grip.',
     longDescription:
-      'A straightforward ceramic mug that survives daily use. The glaze is fired after printing, so the artwork sits under the surface rather than on top of it — it will not scratch off in the dishwasher. The handle is deliberately generous: wide enough for four fingers, which is the detail most cheap mugs get wrong. Available in 11 oz for a standard coffee and 15 oz if you drink like we do.',
+      'A straightforward ceramic mug that survives daily use. The glaze is fired after printing, so the artwork sits under the surface rather than on top of it, it will not scratch off in the dishwasher. The handle is deliberately generous: wide enough for four fingers, which is the detail most cheap mugs get wrong. Available in 11 oz for a standard coffee and 15 oz if you drink like we do.',
     care: [
       'Dishwasher safe (top rack recommended)',
       'Microwave safe',
@@ -204,7 +204,7 @@ export const PRODUCTS = [
     tags: ['sweatshirt', 'crew neck', 'fleece', 'classic'],
     material: '320 GSM brushed fleece',
     description:
-      'A clean crew-neck sweatshirt with a ribbed collar, cuffs and hem — no hood, no pocket, nothing extra.',
+      'A clean crew-neck sweatshirt with a ribbed collar, cuffs and hem, no hood, no pocket, nothing extra.',
     longDescription:
       'The Heritage Crew is intentionally plain. A high ribbed collar with a V-insert at the front, set-in sleeves, and a deep ribbed hem that sits at the hip. 320 GSM brushed fleece gives it structure without bulk. Because there is no hood or pocket breaking up the front panel, this is the easiest garment in the range to print a large centred design on.',
     care: [
@@ -232,7 +232,7 @@ export const PRODUCTS = [
     description:
       'A piqué polo with a flat-knit collar and a two-button placket, cut for a smart rather than boxy fit.',
     longDescription:
-      'Cotton piqué at 220 GSM, knitted so the collar keeps its shape instead of curling after a week. Two-button placket with reinforced stitching, side vents at the hem, and a slightly tapered body so it looks intentional tucked or untucked. The left-chest area takes a small monogram or logo cleanly — this is the standard pick for staff uniforms and corporate gifting.',
+      'Cotton piqué at 220 GSM, knitted so the collar keeps its shape instead of curling after a week. Two-button placket with reinforced stitching, side vents at the hem, and a slightly tapered body so it looks intentional tucked or untucked. The left-chest area takes a small monogram or logo cleanly, this is the standard pick for staff uniforms and corporate gifting.',
     care: [
       'Machine wash warm',
       'Do not bleach',
@@ -258,7 +258,7 @@ export const PRODUCTS = [
     description:
       'A six-panel structured cap with a pre-curved brim and an adjustable metal clasp.',
     longDescription:
-      'Six-panel construction with buckram backing behind the two front panels, which is what keeps the front standing up rather than folding into the crown. Pre-curved brim, six embroidered eyelets, and an adjustable metal clasp at the back that holds its setting. The front panel print area is small by design — logos and short marks read better here than detailed illustrations.',
+      'Six-panel construction with buckram backing behind the two front panels, which is what keeps the front standing up rather than folding into the crown. Pre-curved brim, six embroidered eyelets, and an adjustable metal clasp at the back that holds its setting. The front panel print area is small by design, logos and short marks read better here than detailed illustrations.',
     care: [
       'Spot clean with cool water',
       'Do not machine wash',
@@ -284,11 +284,11 @@ export const PRODUCTS = [
     description:
       'A heavy cotton canvas tote with bar-tacked straps and a flat panel that takes a full-size print.',
     longDescription:
-      'Cut from 280 GSM cotton canvas with the strap joins bar-tacked rather than straight-stitched — that reinforcement is the difference between a tote that lasts a year and one that tears at the shoulder. The straps are long enough to sit on the shoulder over a jacket. Flat front and back panels give you two full print areas, which is why this is a common pick for event and shop merchandise.',
+      'Cut from 280 GSM cotton canvas with the strap joins bar-tacked rather than straight-stitched, that reinforcement is the difference between a tote that lasts a year and one that tears at the shoulder. The straps are long enough to sit on the shoulder over a jacket. Flat front and back panels give you two full print areas, which is why this is a common pick for event and shop merchandise.',
     care: [
       'Machine wash cold on a gentle cycle',
       'Do not bleach',
-      'Hang dry — canvas shrinks in a hot dryer',
+      'Hang dry, canvas shrinks in a hot dryer',
       'Iron on reverse if needed',
     ],
   }),
@@ -310,7 +310,7 @@ export const PRODUCTS = [
     description:
       'Garment-dyed for a deeper, less flat black, in the same relaxed oversized cut.',
     longDescription:
-      'Same pattern as the Premium Oversized Tee, dyed after construction rather than at the yarn stage. Garment dyeing gives a denser, slightly uneven black that does not read as washed-out under strong light, and it means the piece arrives already shrunk — what you receive is the size it stays. Slight colour variation between units is a property of the process, not a fault.',
+      'Same pattern as the Premium Oversized Tee, dyed after construction rather than at the yarn stage. Garment dyeing gives a denser, slightly uneven black that does not read as washed-out under strong light, and it means the piece arrives already shrunk, what you receive is the size it stays. Slight colour variation between units is a property of the process, not a fault.',
     care: [
       'Wash separately for the first two washes',
       'Machine wash cold, inside out',
@@ -381,7 +381,7 @@ export const PRODUCTS = [
     tags: ['sweatshirt', 'fleece', 'studio', 'crew neck'],
     material: '300 GSM loopback fleece',
     description:
-      'Loopback fleece rather than brushed — breathable enough to wear indoors all day.',
+      'Loopback fleece rather than brushed, breathable enough to wear indoors all day.',
     longDescription:
       'Loopback fleece leaves the interior loops unbrushed, which makes this noticeably more breathable than the Heritage Crew. It is the version we reach for in a studio or office rather than outdoors. Clean crew neck, set-in sleeves, ribbed trims. The unbrushed face also takes print with slightly crisper edges.',
     care: ['Machine wash cold', 'Tumble dry low', 'Do not bleach', 'Iron on reverse'],
@@ -402,7 +402,7 @@ export const PRODUCTS = [
     tags: ['polo', 'executive', 'corporate', 'pique', 'formal'],
     material: '240 GSM mercerised cotton piqué',
     description:
-      'Mercerised piqué with a subtle lustre and a firmer collar — the dressier polo in the range.',
+      'Mercerised piqué with a subtle lustre and a firmer collar, the dressier polo in the range.',
     longDescription:
       'Mercerising treats the cotton under tension, which leaves a faint lustre on the surface and makes the colour hold better over repeated washing. The collar is knitted firmer than the Monogram Polo and the placket is fused, so it sits flat under a jacket. This is the option to specify when the polo needs to read as formal-wear rather than casual.',
     care: [
@@ -430,7 +430,7 @@ export const PRODUCTS = [
     description:
       'An unstructured washed-twill cap that sits low and softens with wear.',
     longDescription:
-      'No buckram, no stiffening — the crown sits low and follows the head, and the washed twill is already broken in when it arrives. Curved brim, fabric strap with a metal slider at the back. Because the front panel is soft, keep artwork simple: flat marks and text hold up better here than anything with fine gradients.',
+      'No buckram, no stiffening, the crown sits low and follows the head, and the washed twill is already broken in when it arrives. Curved brim, fabric strap with a metal slider at the back. Because the front panel is soft, keep artwork simple: flat marks and text hold up better here than anything with fine gradients.',
     care: [
       'Hand wash cool',
       'Do not machine wash or tumble dry',
@@ -454,7 +454,7 @@ export const PRODUCTS = [
     tags: ['mug', 'matte', 'black', 'ceramic', 'gift'],
     material: 'Matte-glazed ceramic',
     description:
-      'A matte-finish black mug — light artwork and gold prints stand out sharply against it.',
+      'A matte-finish black mug, light artwork and gold prints stand out sharply against it.',
     longDescription:
       'A matte exterior glaze with a gloss interior. The flat black surface is the reason to choose this one: pale and metallic artwork sits much more clearly on matte than on a reflective glaze. Dishwasher safe, though hand washing will keep the matte finish even for longer. Note that matte surfaces show fingerprints more readily than gloss.',
     care: [
@@ -482,10 +482,10 @@ export const PRODUCTS = [
     description:
       'A gift-weight mug finished with a hand-applied champagne rim. Currently out of stock.',
     longDescription:
-      'The rim band is applied by hand after glazing and fired separately, which is why this piece costs more and why it is not dishwasher or microwave safe — the metallic finish will not survive either. Intended as a gift item rather than a daily driver. Each rim is slightly different by nature of the process.',
+      'The rim band is applied by hand after glazing and fired separately, which is why this piece costs more and why it is not dishwasher or microwave safe, the metallic finish will not survive either. Intended as a gift item rather than a daily driver. Each rim is slightly different by nature of the process.',
     care: [
       'Hand wash only',
-      'NOT microwave safe — the metallic rim will arc',
+      'NOT microwave safe, the metallic rim will arc',
       'Do not soak',
       'Dry immediately with a soft cloth',
     ],
@@ -508,7 +508,7 @@ export const PRODUCTS = [
     description:
       'A larger, gusseted tote that stands up on its own when loaded.',
     longDescription:
-      'The gusseted base is the whole point — it gives the bag a flat bottom so it stands rather than slumping, which matters once there is anything heavy in it. Heavier 340 GSM canvas than the Everyday, longer straps, and a wider opening. Sized for a grocery run or a laptop plus a day of work.',
+      'The gusseted base is the whole point, it gives the bag a flat bottom so it stands rather than slumping, which matters once there is anything heavy in it. Heavier 340 GSM canvas than the Everyday, longer straps, and a wider opening. Sized for a grocery run or a laptop plus a day of work.',
     care: [
       'Machine wash cold, gentle cycle',
       'Do not bleach',
@@ -534,7 +534,7 @@ export const PRODUCTS = [
     description:
       'An extended-length tee with a curved hem, in a cotton-modal blend that drapes rather than holds.',
     longDescription:
-      'The modal content is what makes this one different — it drapes and falls close to the body instead of standing away from it like pure cotton. Extended body length with a curved hem that sits lower at the back. Softer hand-feel than anything else in the range, though the trade-off is that it wrinkles more readily.',
+      'The modal content is what makes this one different, it drapes and falls close to the body instead of standing away from it like pure cotton. Extended body length with a curved hem that sits lower at the back. Softer hand-feel than anything else in the range, though the trade-off is that it wrinkles more readily.',
     care: [
       'Machine wash cold, gentle cycle',
       'Do not wring',
@@ -584,9 +584,9 @@ export const PRODUCTS = [
     tags: ['tee', 'relaxed', 'casual', 'weekend', 'value'],
     material: '170 GSM soft-washed cotton',
     description:
-      'A softer, lighter tee with a relaxed body — the most affordable base in the range.',
+      'A softer, lighter tee with a relaxed body, the most affordable base in the range.',
     longDescription:
-      'Soft-washed at 170 GSM for a lived-in feel straight out of the packet, with a slightly relaxed body through the chest and waist. The lightest fabric we print on, which makes it the value pick for large runs and giveaways. Being lighter, it is marginally less opaque than the Classic Core Tee — worth knowing if you are printing pale artwork on a dark garment.',
+      'Soft-washed at 170 GSM for a lived-in feel straight out of the packet, with a slightly relaxed body through the chest and waist. The lightest fabric we print on, which makes it the value pick for large runs and giveaways. Being lighter, it is marginally less opaque than the Classic Core Tee, worth knowing if you are printing pale artwork on a dark garment.',
     care: ['Machine wash cold', 'Tumble dry low', 'Do not bleach', 'Iron on reverse'],
   }),
   build({
@@ -607,7 +607,7 @@ export const PRODUCTS = [
     description:
       'A full-zip hood in the heaviest fleece we carry, with split front pockets and a metal zip.',
     longDescription:
-      'The heaviest piece in the range at 350 GSM. A full-length metal zip with a matte-black tape, split hand pockets rather than a kangaroo, and a hood lined in the same fleece as the body. Because the front panel is split by the zip, custom artwork works best on the back or as two smaller chest placements — the customiser preview shows the usable area.',
+      'The heaviest piece in the range at 350 GSM. A full-length metal zip with a matte-black tape, split hand pockets rather than a kangaroo, and a hood lined in the same fleece as the body. Because the front panel is split by the zip, custom artwork works best on the back or as two smaller chest placements, the customiser preview shows the usable area.',
     care: [
       'Machine wash cold with the zip closed',
       'Do not bleach',
@@ -659,7 +659,7 @@ export const PRODUCTS = [
     description:
       'A taller structured crown with a flatter brim and a snap closure.',
     longDescription:
-      'A higher crown than the Structured Gold Cap and a flatter brim, which gives the front panel a larger usable print area. Snap closure rather than a metal clasp — easier to adjust, and it will not catch on hair. Brushed twill face with a moisture-wicking sweatband stitched in.',
+      'A higher crown than the Structured Gold Cap and a flatter brim, which gives the front panel a larger usable print area. Snap closure rather than a metal clasp, easier to adjust, and it will not catch on hair. Brushed twill face with a moisture-wicking sweatband stitched in.',
     care: [
       'Spot clean with cool water',
       'Do not machine wash',
@@ -667,7 +667,7 @@ export const PRODUCTS = [
       'Do not iron',
     ],
   }),
-  // TEMPORARY — low-priced item for testing NMI card payments. Remove after testing.
+  // TEMPORARY, low-priced item for testing NMI card payments. Remove after testing.
   build({
     id: 25,
     name: 'Payment Test Mug',

@@ -40,29 +40,29 @@ const SECTIONS = [
         <PolicyList
           items={[
             <>
-              <strong className="text-cream">Contact information</strong> — your name, email address
+              <strong className="text-cream">Contact information</strong>: your name, email address
               and phone number, entered at checkout.
             </>,
             <>
-              <strong className="text-cream">Shipping and billing address</strong> — the address we
+              <strong className="text-cream">Shipping and billing address</strong>: the address we
               deliver to and the billing address of your card, entered at checkout.
             </>,
             <>
-              <strong className="text-cream">Order information</strong> — the products, sizes,
+              <strong className="text-cream">Order information</strong>: the products, sizes,
               colours and quantities you order, the order total and number, and any delivery notes.
             </>,
             <>
-              <strong className="text-cream">Payment information</strong> — card details are entered
+              <strong className="text-cream">Payment information</strong>: card details are entered
               directly into fields hosted by our payment processor, NMI. We receive only a transaction
               reference and the payment result, never your full card number or security code.
             </>,
             <>
-              <strong className="text-cream">Artwork</strong> — design files you send us by email for
+              <strong className="text-cream">Artwork</strong>: design files you send us by email for
               a customised order. Files placed in the on-site customiser stay in your browser and are
               not uploaded.
             </>,
             <>
-              <strong className="text-cream">Technical information</strong> — your IP address and
+              <strong className="text-cream">Technical information</strong>: your IP address and
               browser details, which our hosting provider records in standard server logs and which
               are used at checkout to help prevent fraud.
             </>,
@@ -95,7 +95,7 @@ const SECTIONS = [
         <PolicyNote title="Card details are never stored on this site.">
           Card payments are processed by our payment processor, NMI (Network Merchants, LLC). The
           card number, expiry date and security code fields at checkout are hosted by NMI and sent
-          directly to them over an encrypted connection — this website never receives or stores
+          directly to them over an encrypted connection, this website never receives or stores
           them. NMI returns a single-use token that we use to complete the charge.
         </PolicyNote>
         <p>
@@ -116,15 +116,15 @@ const SECTIONS = [
         <PolicyList
           items={[
             <>
-              <strong className="text-cream">Payment processor (NMI)</strong> — to authorise and
+              <strong className="text-cream">Payment processor (NMI)</strong>: to authorise and
               process your card payment, as described above.
             </>,
             <>
-              <strong className="text-cream">Shipping carriers</strong> — the name, delivery address
+              <strong className="text-cream">Shipping carriers</strong>: the name, delivery address
               and phone number needed to deliver your parcel.
             </>,
             <>
-              <strong className="text-cream">Hosting provider</strong> — serves this website and keeps
+              <strong className="text-cream">Hosting provider</strong>: serves this website and keeps
               standard server logs.
             </>,
           ]}

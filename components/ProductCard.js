@@ -74,7 +74,7 @@ export default function ProductCard({ product, priority = false, className = '' 
             </div>
           )}
 
-          {/* Hover actions — always reachable by keyboard via the buttons below. */}
+          {/* Hover actions, always reachable by keyboard via the buttons below. */}
           {!soldOut && (
             <div
               className={cn(

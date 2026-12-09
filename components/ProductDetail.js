@@ -76,7 +76,7 @@ export default function ProductDetail({ product }) {
           ? `${product.name} saved to your wishlist.`
           : `${product.name} removed from your wishlist.`,
         description: next
-          ? 'Wishlists are kept for this visit only — no account needed.'
+          ? 'Wishlists are kept for this visit only, no account needed.'
           : undefined,
       });
       return next;
@@ -312,7 +312,7 @@ export default function ProductDetail({ product }) {
           </div>
           <p className="mt-5 text-xs leading-relaxed text-faint">
             Still unsure? Measure a garment you already own and wear often, then match it against the
-            chest figure — it is a far more reliable guide than body measurements.
+            chest figure, it is a far more reliable guide than body measurements.
           </p>
         </Modal>
       )}

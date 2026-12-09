@@ -20,7 +20,7 @@ export default function ProductGallery({ images, activeSrc = null, productName }
 
   // A colour swatch selection swaps the lead image, so jump back to it.
   // Adjusting during render (rather than in an effect) avoids painting the old
-  // image for a frame first — see react.dev "adjusting state when a prop changes".
+  // image for a frame first, see react.dev "adjusting state when a prop changes".
   const [lastSrc, setLastSrc] = useState(activeSrc);
   if (activeSrc !== lastSrc) {
     setLastSrc(activeSrc);
@@ -29,7 +29,7 @@ export default function ProductGallery({ images, activeSrc = null, productName }
   }
 
   const gallery = activeSrc
-    ? [{ src: activeSrc, alt: `${productName} — selected colour` }, ...images.slice(1)]
+    ? [{ src: activeSrc, alt: `${productName}, selected colour` }, ...images.slice(1)]
     : images;
 
   const current = gallery[index] || gallery[0];

@@ -53,7 +53,7 @@ export default function Hero() {
             style={{ animationDelay: '120ms' }}
           >
             Premium apparel and accessories printed one order at a time. Choose a product from the
-            catalogue, or upload your own artwork and we&apos;ll print exactly what you designed — no
+            catalogue, or upload your own artwork and we&apos;ll print exactly what you designed, no
             minimum quantity, no setup fee.
           </p>
 

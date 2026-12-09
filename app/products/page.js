@@ -9,7 +9,7 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata = pageMetadata({
   title: 'All Products',
   description:
-    'Browse the full Core Byte Media LLC catalogue — t-shirts, oversized tees, hoodies, sweatshirts, polos, caps, mugs and tote bags. Filter by category, price and availability.',
+    'Browse the full Core Byte Media LLC catalogue: t-shirts, oversized tees, hoodies, sweatshirts, polos, caps, mugs and tote bags. Filter by category, price and availability.',
   path: '/products',
 });
 
@@ -29,7 +29,7 @@ export default function ProductsPage() {
         {/*
           ProductsBrowser reads the URL search params, so it needs a Suspense
           boundary. The fallback is what gets prerendered into the static HTML,
-          so it renders the real (unfiltered) catalogue rather than a spinner —
+          so it renders the real (unfiltered) catalogue rather than a spinner,
           crawlers and no-JS visitors get the full product list, and the
           interactive filters take over on hydration.
         */}

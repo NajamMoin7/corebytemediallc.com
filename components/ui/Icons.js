@@ -3,7 +3,7 @@
  *
  * Kept in-repo rather than pulling an icon package: the site uses ~30 glyphs and
  * this ships only the paths actually rendered. All icons inherit `currentColor`
- * and are `aria-hidden` — label the interactive element, not the glyph.
+ * and are `aria-hidden`, label the interactive element, not the glyph.
  */
 
 const base = {

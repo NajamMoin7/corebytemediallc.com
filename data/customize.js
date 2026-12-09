@@ -46,7 +46,7 @@ export const CUSTOM_PRODUCTS = [
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
     colors: colors('hoodie', ['black', 'white', 'sand', 'navy', 'olive', 'charcoal']),
     printArea: { cx: 50, cy: 44, w: 30, h: 20 },
-    printNote: 'Chest panel above the kangaroo pocket — keep artwork compact.',
+    printNote: 'Chest panel above the kangaroo pocket, keep artwork compact.',
   },
   {
     key: 'sweatshirt',
@@ -56,7 +56,7 @@ export const CUSTOM_PRODUCTS = [
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
     colors: colors('sweatshirt', ['black', 'white', 'sand', 'navy', 'olive', 'charcoal']),
     printArea: { cx: 50, cy: 43, w: 34, h: 24 },
-    printNote: 'Uninterrupted front panel — the largest print area in the range.',
+    printNote: 'Uninterrupted front panel, the largest print area in the range.',
   },
   {
     key: 'mug',
@@ -76,7 +76,7 @@ export const CUSTOM_PRODUCTS = [
     sizes: ['One Size'],
     colors: colors('cap', ['black', 'white', 'sand', 'navy', 'olive', 'charcoal']),
     printArea: { cx: 50, cy: 42, w: 18, h: 11 },
-    printNote: 'Small front panel — logos and short text work best here.',
+    printNote: 'Small front panel, logos and short text work best here.',
   },
   {
     key: 'tote',
@@ -95,7 +95,7 @@ export const ACCEPTED_EXTENSIONS = '.png,.jpg,.jpeg,.svg';
 
 /**
  * Upload ceiling. The preview keeps the file in the browser as a data URL and
- * the cart persists to localStorage, which is capped at a few megabytes — so a
+ * the cart persists to localStorage, which is capped at a few megabytes, so a
  * large file would silently fail to persist. Keep this conservative.
  */
 export const MAX_FILE_BYTES = 4 * 1024 * 1024;

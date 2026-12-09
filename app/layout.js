@@ -21,7 +21,7 @@ const playfair = Playfair_Display({
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${BRAND.name} — Premium Print-on-Demand Apparel & Accessories`,
+    default: `${BRAND.name} | Premium Print-on-Demand Apparel & Accessories`,
     template: `%s | ${BRAND.name}`,
   },
   description: BRAND.description,
@@ -47,13 +47,13 @@ export const metadata = {
     type: 'website',
     siteName: BRAND.name,
     url: SITE_URL,
-    title: `${BRAND.name} — Premium Print-on-Demand`,
+    title: `${BRAND.name} | Premium Print-on-Demand`,
     description: BRAND.description,
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: `${BRAND.name} — Premium Print-on-Demand`,
+    title: `${BRAND.name} | Premium Print-on-Demand`,
     description: BRAND.description,
   },
   robots: {
@@ -113,7 +113,7 @@ export default function RootLayout({ children }) {
       <body className="flex min-h-full flex-col bg-ink text-cream antialiased">
         <script
           type="application/ld+json"
-          // Static, developer-authored JSON — no user input reaches this string.
+          // Static, developer-authored JSON, no user input reaches this string.
           dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANISATION_JSON_LD) }}
         />
         <Providers>

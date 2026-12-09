@@ -21,7 +21,7 @@ const TOKEN_TIMEOUT_MS = 15000;
 /**
  * Card number, expiry and CVV fields rendered by NMI Collect.js.
  *
- * Each field is an iframe served by NMI, so card data never touches this site —
+ * Each field is an iframe served by NMI, so card data never touches this site,
  * the parent calls `ref.current.tokenize()` and receives a single-use payment
  * token to send to `/api/checkout`.
  */

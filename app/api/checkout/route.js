@@ -15,7 +15,7 @@ import { US_STATES } from '@/data/us-states';
 /** Largest request body accepted; a full 50-line cart is well under this. */
 const MAX_BODY_BYTES = 32 * 1024;
 
-/** Payment attempts per IP — blunts card-testing bots. */
+/** Payment attempts per IP, blunts card-testing bots. */
 const ATTEMPT_LIMIT = { limit: 10, windowMs: 15 * 60 * 1000 };
 /** Declines per IP before card checkout is locked for that IP. */
 const DECLINE_LIMIT = { limit: 4, windowMs: 60 * 60 * 1000 };
@@ -26,7 +26,7 @@ function reply(body, status = 200, headers = {}) {
   return Response.json(body, { status, headers: { ...NO_STORE, ...headers } });
 }
 
-/** Rejects cross-site posts — the checkout page is the only legitimate caller. */
+/** Rejects cross-site posts, the checkout page is the only legitimate caller. */
 function isSameOrigin(request) {
   const origin = request.headers.get('origin');
   const host = request.headers.get('x-forwarded-host') || request.headers.get('host');
@@ -119,7 +119,7 @@ export async function POST(request) {
         message: result.message,
       });
       throw new CheckoutError(
-        'We could not process your card right now. You have not been charged — please try again.',
+        'We could not process your card right now. You have not been charged, please try again.',
         { status: 502 },
       );
     }
@@ -129,7 +129,7 @@ export async function POST(request) {
       const voided = await voidTransaction(result.transactionId).catch(() => false);
       rateLimit(`decline:${ip}`, DECLINE_LIMIT);
       if (!voided) {
-        console.error('[checkout] CVV mismatch and void failed — review manually', {
+        console.error('[checkout] CVV mismatch and void failed, review manually', {
           orderNumber,
           transactionId: result.transactionId,
         });

@@ -3,7 +3,7 @@ import { getAllProducts } from '@/lib/products';
 
 /**
  * Static routes with a hand-set priority, plus every product page.
- * Cart, checkout and search are excluded — they carry `noindex`.
+ * Cart, checkout and search are excluded, they carry `noindex`.
  */
 const STATIC_ROUTES = [
   { path: '', priority: 1, changeFrequency: 'weekly' },

@@ -51,7 +51,7 @@ const PROCESS = [
   {
     Icon: PackageIcon,
     step: 'Sourcing',
-    body: 'Base garments are selected on fabric weight, collar construction and how cleanly they take ink — in that order.',
+    body: 'Base garments are selected on fabric weight, collar construction and how cleanly they take ink, in that order.',
   },
   {
     Icon: PaletteIcon,
@@ -96,7 +96,7 @@ export default function AboutPage() {
               <p>
                 We work the other way round. Nothing is printed until it is ordered, which means a
                 single tee for one person costs the same per unit as the fiftieth in a team order.
-                The trade-off we refuse to make is on the base product — a print is only as good as
+                The trade-off we refuse to make is on the base product, a print is only as good as
                 what it sits on.
               </p>
               <p>
@@ -248,8 +248,8 @@ export default function AboutPage() {
             </h2>
             <p className="max-w-xl text-pretty text-sm leading-relaxed text-muted sm:text-base">
               Upload a logo, an illustration or a photograph, place it on the product in the browser,
-              and order exactly one if that is all you need. The same process handles a full team run
-              — the only thing that changes is the quantity field.
+              and order exactly one if that is all you need. The same process handles a full team run,
+              the only thing that changes is the quantity field.
             </p>
             <div className="mt-2 flex flex-col gap-3 sm:flex-row">
               <Button href="/customize" size="lg">

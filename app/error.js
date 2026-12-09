@@ -14,7 +14,7 @@ export default function Error({ error, reset }) {
         <p className="eyebrow">Something went wrong</p>
         <h1 className="text-3xl text-cream sm:text-4xl">We hit an unexpected error</h1>
         <p className="mx-auto max-w-md text-sm leading-relaxed text-muted">
-          Try again — if it keeps happening, the details below help us track it down.
+          Try again, if it keeps happening, the details below help us track it down.
         </p>
         {error?.digest && (
           <p className="text-xs text-faint">

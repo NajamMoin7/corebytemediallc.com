@@ -65,7 +65,7 @@ const SECTIONS = [
           items={[
             'We will arrange a replacement at no cost, or a full refund if you prefer.',
             'You do not pay return shipping when the item arrived damaged.',
-            'Keep the packaging until the claim is resolved — carriers sometimes ask to inspect it.',
+            'Keep the packaging until the claim is resolved, carriers sometimes ask to inspect it.',
           ]}
         />
         <p>
@@ -101,7 +101,7 @@ const SECTIONS = [
     body: (
       <>
         <p>
-          Manufacturing defects — a failed seam, a printing fault, a hardware failure — are covered
+          Manufacturing defects (a failed seam, a printing fault, a hardware failure) are covered
           whether or not the item has been worn.
         </p>
         <PolicyList
@@ -139,7 +139,7 @@ const SECTIONS = [
         />
         <p>
           Because size cannot be exchanged on a custom item, please check the size guide on the
-          product page before ordering. If you are unsure, message us first — we would rather answer
+          product page before ordering. If you are unsure, message us first, we would rather answer
           a sizing question than print the wrong thing.
         </p>
       </>
@@ -171,7 +171,7 @@ const SECTIONS = [
         <p>Once we receive a returned item, the process is:</p>
         <ol className="space-y-3">
           {[
-            'We inspect the item against the eligibility conditions — this usually takes ' + RETURNS.inspectionDays + ' business days.',
+            'We inspect the item against the eligibility conditions, this usually takes ' + RETURNS.inspectionDays + ' business days.',
             'We email you the outcome, whether approved or not, with the reason.',
             `Approved refunds are issued within ${RETURNS.refundDays}.`,
             'Refunds are issued to the original card used to pay for the order.',
@@ -185,7 +185,7 @@ const SECTIONS = [
           ))}
         </ol>
         <p>
-          The original shipping charge is refunded only where the return is due to our error — a
+          The original shipping charge is refunded only where the return is due to our error, a
           damaged, defective or incorrect item.
         </p>
       </>
@@ -222,7 +222,7 @@ const SECTIONS = [
       <>
         <PolicyList
           items={[
-            'Pack the return securely — items damaged on the way back to us may not qualify for a refund.',
+            'Pack the return securely, items damaged on the way back to us may not qualify for a refund.',
             'Use a trackable shipping service and keep the receipt until the refund is settled.',
             'Return shipping for a change of mind is paid by you. We cover it when the fault is ours.',
             'Include the order number inside the parcel so we can match it to your order.',
@@ -235,7 +235,7 @@ const SECTIONS = [
             {CONTACT.email}
           </a>{' '}
           with your order number and what is wrong. Please wait for confirmation before sending
-          anything back — unannounced returns are difficult to trace.
+          anything back, unannounced returns are difficult to trace.
         </PolicyNote>
       </>
     ),
@@ -252,7 +252,7 @@ export default function ReturnsPage() {
       intro={
         <>
           <strong>The short version:</strong> {RETURNS.windowDays} days to return an unused catalogue
-          item. Damaged, defective or incorrect items are always covered — including custom ones.
+          item. Damaged, defective or incorrect items are always covered, including custom ones.
           Custom items cannot be returned for a change of mind or a size chosen in error, because
           they are made specifically for you.
         </>

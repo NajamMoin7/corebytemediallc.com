@@ -4,7 +4,7 @@
  */
 
 const APPAREL_GUIDE = {
-  note: 'Measured flat, in inches. Allow up to half an inch of variance — these are cut-and-sew garments, not moulded parts.',
+  note: 'Measured flat, in inches. Allow up to half an inch of variance, these are cut-and-sew garments, not moulded parts.',
   columns: ['Size', 'Chest', 'Length', 'Sleeve'],
   rows: [
     ['XS', '18"', '26"', '7.5"'],

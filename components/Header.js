@@ -61,7 +61,7 @@ export default function Header() {
       >
         <div className="container-page flex h-16 items-center justify-between gap-4 md:h-20">
           {/* The supplied lockup is stacked, so its wordmark is unreadable at
-              header scale — the hexagon mark is used here and the full lockup
+              header scale, the hexagon mark is used here and the full lockup
               appears wherever there is room for it. */}
           <Logo
             variant="mark"

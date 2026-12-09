@@ -117,7 +117,7 @@ export default function CartView() {
         }
       >
         <p className="text-sm leading-relaxed text-muted">
-          You will need to add the items again — including re-uploading artwork for any custom
+          You will need to add the items again, including re-uploading artwork for any custom
           products.
         </p>
       </Modal>

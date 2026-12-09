@@ -10,7 +10,7 @@ export const CATEGORIES = [
     name: 'T-Shirts',
     short: 'Everyday weight, ring-spun cotton.',
     description:
-      'Soft ring-spun cotton tees with a clean shoulder line and a print area that holds fine detail. The workhorse of any custom range — equally good for a single personal design or a full team run.',
+      'Soft ring-spun cotton tees with a clean shoulder line and a print area that holds fine detail. The workhorse of any custom range, equally good for a single personal design or a full team run.',
     image: '/photos/core-byte-tee.png',
     from: 26,
   },

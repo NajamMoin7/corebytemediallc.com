@@ -6,7 +6,7 @@ import { cn } from '@/lib/utils';
 /**
  * The brand lockup.
  *
- * The artwork is never recoloured, filtered or distorted here — it is rendered
+ * The artwork is never recoloured, filtered or distorted here, it is rendered
  * at its natural aspect ratio and only scaled. To change the logo, edit `LOGO`
  * in data/site.js; nothing else references the file path.
  */
@@ -19,7 +19,7 @@ export default function Logo({
 }) {
   const isMark = variant === 'mark';
   const src = isMark ? LOGO.mark : LOGO.full;
-  // Both variants keep their own intrinsic ratio — the artwork is only ever
+  // Both variants keep their own intrinsic ratio, the artwork is only ever
   // scaled, never stretched to fit a box.
   const ratio = isMark
     ? LOGO.markWidth / LOGO.markHeight
@@ -51,7 +51,7 @@ export default function Logo({
   return (
     <Link
       href={href}
-      aria-label={`${BRAND.name} — home`}
+      aria-label={`${BRAND.name} home`}
       className="inline-flex items-center rounded-sm transition-opacity duration-300 hover:opacity-85"
     >
       {content}

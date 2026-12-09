@@ -41,7 +41,7 @@ const ROTATION_RANGE = { min: -180, max: 180, step: 1 };
  *
  * Everything runs in the browser: the uploaded file is read with FileReader,
  * held as a data URL, positioned with pointer/keyboard controls, and carried
- * into the cart. No network request is made and no file leaves the device — see
+ * into the cart. No network request is made and no file leaves the device, see
  * lib/customize.js for the seam where a real upload endpoint would attach.
  */
 export default function CustomizeProduct() {
@@ -312,7 +312,7 @@ function Customizer({ initialDraft }) {
       setUploadError('Upload a design before adding this product to your cart.');
       toast({
         title: 'No design uploaded',
-        description: 'Add your artwork first — that is what makes it a custom product.',
+        description: 'Add your artwork first, that is what makes it a custom product.',
         variant: 'error',
       });
       fileInputRef.current?.focus();
@@ -419,7 +419,7 @@ function Customizer({ initialDraft }) {
         </div>
 
         <p className="mt-3 text-xs leading-relaxed text-faint">
-          {base.printNote} The preview approximates placement and scale — it is not a colour proof.
+          {base.printNote} The preview approximates placement and scale, it is not a colour proof.
         </p>
       </div>
 
@@ -534,7 +534,7 @@ function Customizer({ initialDraft }) {
             <div className="space-y-4">
               <div className="flex items-center gap-3.5 rounded-lg border border-gold/25 bg-gold/[0.05] p-3.5">
                 <span className="relative h-12 w-12 shrink-0 overflow-hidden rounded border border-line bg-ink">
-                  {/* Local data URL — next/image cannot optimise this. */}
+                  {/* Local data URL, next/image cannot optimise this. */}
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={artwork} alt="" className="h-full w-full object-contain" />
                 </span>
@@ -643,7 +643,7 @@ function Customizer({ initialDraft }) {
           </div>
 
           <p className="text-xs leading-relaxed text-faint">
-            {formatPrice(base.basePrice)} each. Printing is included — there is no setup fee and no
+            {formatPrice(base.basePrice)} each. Printing is included, there is no setup fee and no
             minimum order.
           </p>
 
@@ -674,13 +674,13 @@ function Customizer({ initialDraft }) {
           <p className="flex items-start gap-2 rounded-lg border border-line bg-charcoal/40 p-4 text-xs leading-relaxed text-muted">
             <AlertIcon size={14} className="mt-px shrink-0 text-gold/70" />
             Your design is too large to save in this browser, so it will not survive a page refresh.
-            It still works normally for this visit — try a smaller file if you want it kept.
+            It still works normally for this visit, try a smaller file if you want it kept.
           </p>
         )}
 
         <p className="rounded-lg border border-gold/20 bg-gold/[0.04] p-4 text-xs leading-relaxed text-champagne">
           <span className="font-medium">How your file is handled.</span> The preview runs entirely in
-          your browser — your artwork is never uploaded to a server from this page. After you order,
+          your browser, your artwork is never uploaded to a server from this page. After you order,
           we email you to collect the original file so we can print it at full resolution. You are
           responsible for holding the rights to any artwork you send us.
         </p>

@@ -4,7 +4,7 @@ import { cn } from '@/lib/utils';
 
 /**
  * Gold ring spinner. `size` is the diameter in pixels.
- * Under prefers-reduced-motion the ring stops turning (globals.css) — the
+ * Under prefers-reduced-motion the ring stops turning (globals.css), the
  * label below still communicates that something is loading.
  */
 export function Spinner({ size = 40, className = '' }) {

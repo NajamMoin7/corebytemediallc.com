@@ -101,7 +101,7 @@ export default function SearchResults() {
                 <p className="text-lg text-cream">Nothing matched that search</p>
                 <p className="max-w-sm text-sm leading-relaxed text-muted">
                   We searched product names, categories, descriptions and tags. Try a shorter or more
-                  general term — or browse the full catalogue.
+                  general term, or browse the full catalogue.
                 </p>
                 <div className="mt-2 flex flex-col gap-3 sm:flex-row">
                   <Button href="/products" size="sm">

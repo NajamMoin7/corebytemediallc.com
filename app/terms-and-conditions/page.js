@@ -6,7 +6,7 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata = pageMetadata({
   title: 'Terms & Conditions',
   description:
-    'Terms of use for the Core Byte Media LLC website — orders, pricing, cancellation, card payments, customised products, intellectual property in uploaded designs, prohibited content and liability.',
+    'Terms of use for the Core Byte Media LLC website: orders, pricing, cancellation, card payments, customised products, intellectual property in uploaded designs, prohibited content and liability.',
   path: '/terms-and-conditions',
 });
 
@@ -43,7 +43,7 @@ const SECTIONS = [
         <PolicyList
           items={[
             'Screen colours differ between devices; the colour name is the reliable reference, not the pixel colour.',
-            'Product imagery on this site is representative — it shows the cut, colourway and print placement rather than acting as a photographic proof.',
+            'Product imagery on this site is representative, it shows the cut, colourway and print placement rather than acting as a photographic proof.',
             'Garment measurements are taken flat and may vary by up to half an inch.',
             'Garment-dyed items vary slightly in shade between units by nature of the process.',
           ]}
@@ -102,7 +102,7 @@ const SECTIONS = [
         </p>
         <PolicyList
           items={[
-            'You will see an order number on the confirmation screen — keep it for any correspondence.',
+            'You will see an order number on the confirmation screen, keep it for any correspondence.',
             'We may decline an order where stock is unavailable, the delivery address is outside our delivery area, or the order appears fraudulent.',
             'For customised orders, we contact you to collect the artwork file before printing begins.',
           ]}
@@ -117,7 +117,7 @@ const SECTIONS = [
       <>
         <PolicyList
           items={[
-            'Standard catalogue orders can be cancelled before dispatch — contact us as soon as possible with your order number.',
+            'Standard catalogue orders can be cancelled before dispatch, contact us as soon as possible with your order number.',
             'Customised orders can be cancelled only before printing starts. Once your artwork is on the press, the order cannot be cancelled.',
             'We may cancel an order if we cannot fulfil it, if the delivery address is unreachable, or if repeated delivery attempts fail.',
             'If an order is cancelled before dispatch, the full amount charged to your card is refunded to the same card.',
@@ -233,7 +233,7 @@ const SECTIONS = [
       <>
         <p>
           Delivery is handled by third-party carriers. Timeframes on the shipping page are estimates
-          based on typical carrier performance — they are not guaranteed delivery dates.
+          based on typical carrier performance, they are not guaranteed delivery dates.
         </p>
         <PolicyList
           items={[
@@ -337,7 +337,7 @@ export default function TermsPage() {
       breadcrumb="Terms & Conditions"
       eyebrow="The agreement"
       title="Terms & Conditions"
-      description="The terms that apply when you use this website and place an order — including who is responsible for uploaded artwork and how card payments are processed."
+      description="The terms that apply when you use this website and place an order, including who is responsible for uploaded artwork and how card payments are processed."
       intro={
         <>
           <strong>Worth reading first:</strong> card payments are charged when you place your order

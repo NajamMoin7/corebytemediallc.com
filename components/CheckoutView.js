@@ -141,7 +141,7 @@ export default function CheckoutView() {
         body: JSON.stringify({
           token,
           customer: values,
-          // Only identifiers go up — the server prices every line itself.
+          // Only identifiers go up, the server prices every line itself.
           items: items.map(({ key, productId, size, color, quantity, custom }) => ({
             key,
             productId,
@@ -168,7 +168,7 @@ export default function CheckoutView() {
 
       toast({
         title: 'Payment successful.',
-        description: `Order ${placed.orderNumber} — ${formatPrice(placed.totals.total)} charged to your card.`,
+        description: `Order ${placed.orderNumber}: ${formatPrice(placed.totals.total)} charged to your card.`,
         variant: 'success',
         duration: 7000,
       });
@@ -233,7 +233,7 @@ export default function CheckoutView() {
         <div className="space-y-2">
           <h2 className="text-2xl text-cream">There is nothing to check out</h2>
           <p className="mx-auto max-w-sm text-sm leading-relaxed text-muted">
-            Add something to your cart first — then come back here to complete the order.
+            Add something to your cart first, then come back here to complete the order.
           </p>
         </div>
         <div className="flex flex-col gap-3 sm:flex-row">

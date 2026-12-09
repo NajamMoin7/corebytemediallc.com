@@ -6,7 +6,7 @@ const STEPS = [
   {
     Icon: PackageIcon,
     title: 'Choose a Product',
-    body: 'Pick the base — tee, hoodie, sweatshirt, mug, cap or tote — then set the size and colour.',
+    body: 'Pick the base (tee, hoodie, sweatshirt, mug, cap or tote), then set the size and colour.',
   },
   {
     Icon: UploadIcon,

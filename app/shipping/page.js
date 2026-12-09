@@ -78,7 +78,7 @@ const SECTIONS = [
         </div>
         <PolicyNote tone="plain">
           These are estimates based on typical carrier performance, not guarantees. We do not offer
-          guaranteed delivery dates — once a parcel is with the carrier, its transit time is outside
+          guaranteed delivery dates, once a parcel is with the carrier, its transit time is outside
           our control.
         </PolicyNote>
       </>
@@ -100,8 +100,8 @@ const SECTIONS = [
             <>
               <strong className="text-cream">
                 Free standard shipping on orders {formatPrice(SHIPPING.freeShippingThreshold)}+
-              </strong>{' '}
-              — calculated on the order subtotal, before shipping.
+              </strong>,
+              calculated on the order subtotal, before shipping.
             </>,
             'The exact shipping amount is shown in your cart and again at checkout before you confirm.',
           ]}
@@ -110,8 +110,8 @@ const SECTIONS = [
           <PolicyNote title="A note on these figures">
             The rates above are example values for this storefront. They live in a single
             configuration block (<span className="font-mono text-xs">STORE_CONFIG</span> in{' '}
-            <span className="font-mono text-xs">data/site.js</span>) and can be changed in one place
-            — the cart, checkout, FAQ and this page all read from it.
+            <span className="font-mono text-xs">data/site.js</span>) and can be changed in one place,
+            the cart, checkout, FAQ and this page all read from it.
           </PolicyNote>
         )}
       </>
@@ -129,7 +129,7 @@ const SECTIONS = [
       <>
         <p>
           Sales tax is not calculated on this website. US sales tax is destination-based and varies
-          by state, county and city — there is no single rate that would be correct for every
+          by state, county and city, there is no single rate that would be correct for every
           address. Rather than show a number that would be wrong for most customers, the order
           summary states that any applicable tax is handled at fulfilment.
         </p>
@@ -170,7 +170,7 @@ const SECTIONS = [
           number. Tracking usually becomes active within a few hours of the first carrier scan.
         </p>
         <PolicyNote tone="plain">
-          This website does not currently have a customer account area or a built-in tracking page —
+          This website does not currently have a customer account area or a built-in tracking page,
           tracking is provided by email and followed on the carrier&apos;s own website. An
           order-tracking page is planned alongside the order management system.
         </PolicyNote>

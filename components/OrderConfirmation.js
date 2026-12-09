@@ -10,7 +10,7 @@ import { CheckCircleIcon, CreditCardIcon, MailIcon, TruckIcon } from './ui/Icons
 /**
  * Post-order screen.
  *
- * The order number is generated client-side for this demo storefront — a real
+ * The order number is generated client-side for this demo storefront, a real
  * deployment would render the identifier returned by the order system.
  */
 export default function OrderConfirmation({ order }) {
@@ -207,7 +207,7 @@ export default function OrderConfirmation({ order }) {
 
       <p className="mt-8 text-center text-xs leading-relaxed text-faint">
         This storefront stores orders in your browser for the current session only. Connecting an
-        order management system is the intended next step — see the notes in{' '}
+        order management system is the intended next step, see the notes in{' '}
         <span className="font-mono">lib/cart.js</span>.
       </p>
     </div>

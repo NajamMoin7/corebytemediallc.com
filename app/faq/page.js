@@ -65,8 +65,8 @@ export default function FaqPage() {
               Email{' '}
               <a href={`mailto:${CONTACT.email}`} className="text-gold hover:text-champagne">
                 {CONTACT.email}
-              </a>{' '}
-              — {CONTACT.responseTime.toLowerCase()}
+              </a>,
+              {CONTACT.responseTime.toLowerCase()}
             </p>
           </div>
         </nav>

@@ -29,13 +29,13 @@ function buildMailto(values) {
   const lines = [
     values.message.trim(),
     '',
-    '—',
+    '--------',
     `Name: ${values.name.trim()}`,
     `Email: ${values.email.trim()}`,
     values.phone.trim() ? `Phone: ${values.phone.trim()}` : null,
   ].filter((line) => line !== null);
 
-  const subject = encodeURIComponent(`${values.subject} — ${values.name.trim()}`);
+  const subject = encodeURIComponent(`${values.subject} | ${values.name.trim()}`);
   const body = encodeURIComponent(lines.join('\n'));
   return `mailto:${CONTACT.email}?subject=${subject}&body=${body}`;
 }
@@ -161,7 +161,7 @@ export default function ContactForm() {
           onChange={update}
           autoComplete="tel"
           placeholder="0300 0000000"
-          hint="Optional — only if you would rather we called."
+          hint="Optional, only if you would rather we called."
         />
         <Field
           id="subject"

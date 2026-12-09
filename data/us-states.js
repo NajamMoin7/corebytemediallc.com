@@ -62,7 +62,7 @@ export const US_STATES = [
 /** Two-letter codes, for validating a stored order record. */
 export const US_STATE_CODES = US_STATES.map((state) => state.code);
 
-/** `"Texas (TX)"` — what the checkout select shows. */
+/** `"Texas (TX)"`, what the checkout select shows. */
 export function stateLabel(state) {
   return `${state.name} (${state.code})`;
 }
