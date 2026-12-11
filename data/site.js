@@ -48,7 +48,7 @@ export const LOGO = {
  * contact surfaces and structured data stay in sync.
  */
 export const CONTACT = {
-  email: 'support@corebytemediallc.com',
+  email: 'info@corebytemediallc.com',
   phoneDisplay: '(754) 247-8047',
   phoneHref: '+17542478047',
   hours: [
