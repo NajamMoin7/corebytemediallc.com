@@ -49,8 +49,8 @@ export const LOGO = {
  */
 export const CONTACT = {
   email: 'info@corebytemediallc.com',
-  phoneDisplay: '(754) 247-8047',
-  phoneHref: '+17542478047',
+  phoneDisplay: '+1 707-416-4773',
+  phoneHref: '+17074164773',
   hours: [
     { days: 'Monday – Friday', time: '9:00 AM – 6:00 PM (ET)' },
     { days: 'Saturday', time: '11:00 AM – 4:00 PM (ET)' },
